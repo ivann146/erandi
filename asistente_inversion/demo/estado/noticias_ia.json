@@ -1,29 +1,29 @@
 {
   "nombre": "noticias_ia",
-  "efectivo": 16529.95376721004,
+  "efectivo": 27110.889872029336,
   "comision": 0.0029,
   "posiciones": {
-    "ALSEA.MX": 3558,
-    "BIMBOA.MX": 3113,
-    "GRUMAB.MX": 757,
-    "PINFRA.MX": 609,
-    "ALPEKA.MX": 13691,
-    "RA.MX": 1423
+    "Q.MX": 989,
+    "ASURB.MX": 378,
+    "BIMBOA.MX": 2816,
+    "CEMEXCPO.MX": 10493,
+    "PE&OLES.MX": 281,
+    "ALPEKA.MX": 14175
   },
-  "comisiones_pagadas": 27269.418306260628,
+  "comisiones_pagadas": 33840.10083419293,
   "deslizamiento": 0.001,
   "isr": 0.1,
   "costos": {
-    "ALSEA.MX": 41.76235910816574,
-    "BIMBOA.MX": 55.34516794928397,
-    "GRUMAB.MX": 270.652227967337,
-    "PINFRA.MX": 311.1361564987701,
-    "ALPEKA.MX": 14.707177102041433,
-    "RA.MX": 152.49284438266295
+    "Q.MX": 149.9346964884201,
+    "ASURB.MX": 426.61054099421074,
+    "BIMBOA.MX": 70.37359175816574,
+    "CEMEXCPO.MX": 19.515872912141987,
+    "PE&OLES.MX": 727.7693707769348,
+    "ALPEKA.MX": 14.767411697295854
   },
-  "deslizamiento_pagado": 9402.300893486383,
+  "deslizamiento_pagado": 11668.07290671571,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": 150128.87043978856,
-  "impuesto_pendiente": 15012.887043978857
+  "ganancia_anio": 153438.43205047637,
+  "impuesto_pendiente": 15343.843205047639
 }

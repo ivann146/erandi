@@ -216,7 +216,7 @@ Si hay algo en rojo o amarillo, el panel principal muestra un aviso.
 - Solo lee **títulos y resúmenes** de las noticias, no el artículo completo.
 - El modelo de 3B parámetros es pequeño: entiende bien el español, pero a veces se equivoca. El reporte muestra su razonamiento para que lo puedas revisar.
 - Las operaciones usan el **precio de cierre del día**; en la vida real habría pequeñas diferencias de precio.
-- La lista de emisoras se debe **revisar contra la composición oficial del IPC**, que cambia con el tiempo.
+- La lista de emisoras está actualizada con los rebalanceos de **marzo 2026** (entra Volaris, sale Becle) y **septiembre 2026** (entra Alpek, sale Televisa). El IPC se rebalancea cada marzo y septiembre: hay que actualizar `EMISORAS` en `src/config.py` después de cada uno y mover las que salen a `EMISORAS_ANTERIORES`. Las carteras que tengan acciones de una emisora que salió las venden en la siguiente corrida de la tarde.
 - Las reglas de emergencia no se pueden simular hacia atrás (no hay historia gratuita de precios cada 15 minutos), así que solo se ven en los datos reales.
 - El laboratorio de la interfaz y los datos de ejemplo simulan solo la revisión de la tarde, no la de la mañana (en los datos de ejemplo, la cartera macro usa el S&P 500 del día en lugar de los futuros de la noche).
 - Las carteras `macro` y `ml` se agregaron después: en los datos reales empiezan en una fecha posterior a las demás.

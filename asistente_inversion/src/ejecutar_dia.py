@@ -130,6 +130,17 @@ def guardar_precios(cierres):
 
 
 # ---------------------------------------------------------------- 4: carteras
+def tickers_en_carteras():
+    """Todo lo que tienen las carteras (aunque ya no esté en la lista de emisoras), para tener su precio."""
+    return sorted({t for c in cargar_carteras().values() for t in c.posiciones})
+
+
+def motivo_salida(t):
+    if t in C.EMISORAS_ANTERIORES:
+        return f"Salió del IPC: {C.EMISORAS_ANTERIORES[t]} ya no está en la lista de emisoras"
+    return "ya no cumple la regla"
+
+
 def cargar_carteras():
     C.DIR_ESTADO.mkdir(exist_ok=True)
     carteras, ops = {}, None
@@ -305,13 +316,14 @@ def corrida_hora(emisoras, evaluaciones, nuevas):
     """Revisión con la Bolsa abierta: órdenes de la mañana y reglas de emergencia de la IA."""
     ahora = datetime.now(ZONA_MX)
     hoy = ahora.date().isoformat()
-    precios_ahora, hora_barra = precios_intradia(list(emisoras) + [C.INDICE])
+    tickers = sorted(set(emisoras) | set(tickers_en_carteras()))
+    precios_ahora, hora_barra = precios_intradia(tickers + [C.INDICE])
     if not precios_ahora:
         print("   La Bolsa no tiene operaciones hoy (cerrada o día festivo).")
         return 0, "La Bolsa no tuvo operaciones (cerrada o día festivo)."
     hora = f"{hora_barra:%H:%M}"
     inicio = (date.today() - timedelta(days=20)).isoformat()
-    cierres, aperturas = descargar(list(emisoras) + [C.INDICE], inicio=inicio)
+    cierres, aperturas = descargar(tickers + [C.INDICE], inicio=inicio)
     ayer = cierres[cierres.index.date < ahora.date()]
     cierre_ayer = ayer.iloc[-1].dropna().to_dict() if not ayer.empty else {}
     # Para valuar emisoras sin precio de hoy se usa su último cierre.
@@ -418,7 +430,8 @@ def _main(info):
 
     print("3) Descargando precios...")
     inicio = (date.today() - timedelta(days=365 * C.ANIOS_HISTORIA)).isoformat()
-    cierres, aperturas = descargar(list(emisoras) + [C.INDICE] + C.TICKERS_MACRO, inicio=inicio)
+    tickers = sorted(set(emisoras) | set(tickers_en_carteras()))
+    cierres, aperturas = descargar(tickers + [C.INDICE] + C.TICKERS_MACRO, inicio=inicio)
     guardar_precios(cierres)
     fecha_precio = cierres.index[-1].date().isoformat()
     info["fecha_precios"] = fecha_precio
@@ -461,6 +474,7 @@ def _main(info):
                             f"exactitud {ml_met['exactitud']:.0%} (azar ≈ 50%).")
         for nombre, (objetivo, motivos) in objetivos.items():
             cartera = carteras[nombre]
+            motivos = {**{t: motivo_salida(t) for t in cartera.posiciones if t not in validos}, **motivos}
             operaciones += [{**o, "fecha": fecha_precio} for o in cartera.rebalancear(objetivo, precios, motivos,
                                                                                         fecha=fecha_precio)]
         for nombre, cartera in carteras.items():
@@ -509,7 +523,7 @@ def escribir_reporte(fecha, analizador, nuevas, puntos, carteras, precios, opera
     if operaciones:
         L += ["| Cartera | Operación | Emisora | Acciones | Precio | Motivo |", "|---|---|---|---:|---:|---|"]
         for o in operaciones:
-            nombre = emisoras.get(o["ticker"], (o["ticker"],))[0]
+            nombre = emisoras.get(o["ticker"], (C.EMISORAS_ANTERIORES.get(o["ticker"], o["ticker"]),))[0]
             L.append(f"| {o['cartera']} | {o['tipo']} | {nombre} | {o['acciones']:,} | "
                      f"${o['precio']:,.2f} | {o['motivo']} |")
     else:

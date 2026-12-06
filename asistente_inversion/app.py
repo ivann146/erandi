@@ -52,7 +52,11 @@ FUENTES_DATOS = {"Datos reales": C.RAIZ, "Datos de ejemplo": C.RAIZ / "demo"}
 
 
 def nombre(t):
-    return "Mercado en general" if t == "MERCADO" else C.EMISORAS.get(t, (t,))[0]
+    if t == "MERCADO":
+        return "Mercado en general"
+    if t in C.EMISORAS:
+        return C.EMISORAS[t][0]
+    return f"{C.EMISORAS_ANTERIORES[t]} (salió del IPC)" if t in C.EMISORAS_ANTERIORES else t
 
 
 def hora_mx(fechas):

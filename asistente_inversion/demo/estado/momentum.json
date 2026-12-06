@@ -1,29 +1,29 @@
 {
   "nombre": "momentum",
-  "efectivo": 14.792226903460687,
+  "efectivo": 52.06314083567122,
   "comision": 0.0029,
   "posiciones": {
-    "ALSEA.MX": 2846,
-    "Q.MX": 844,
-    "GCARSOA1.MX": 853,
-    "GAPB.MX": 374,
-    "CHDRAUIB.MX": 1401,
-    "BIMBOA.MX": 2167
+    "ALSEA.MX": 2959,
+    "GCARSOA1.MX": 822,
+    "VOLARA.MX": 10789,
+    "GAPB.MX": 372,
+    "CHDRAUIB.MX": 1443,
+    "BIMBOA.MX": 1977
   },
-  "comisiones_pagadas": 60388.16115150138,
+  "comisiones_pagadas": 65192.75811906305,
   "deslizamiento": 0.001,
   "isr": 0.1,
   "costos": {
     "ALSEA.MX": 47.083047541834254,
-    "Q.MX": 176.38337744157255,
-    "GCARSOA1.MX": 173.47442418366853,
+    "GCARSOA1.MX": 173.47417992878246,
+    "VOLARA.MX": 15.289440707449723,
     "GAPB.MX": 444.2772161403259,
-    "CHDRAUIB.MX": 115.53918108459777,
-    "BIMBOA.MX": 73.90733425530166
+    "CHDRAUIB.MX": 116.68363743703534,
+    "BIMBOA.MX": 75.29271749999998
   },
-  "deslizamiento_pagado": 20822.58507088246,
+  "deslizamiento_pagado": 22479.349144535536,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": -80958.33521243765,
+  "ganancia_anio": -70576.33176539936,
   "impuesto_pendiente": 0.0
 }

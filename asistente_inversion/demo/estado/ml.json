@@ -1,21 +1,15 @@
 {
   "nombre": "ml",
-  "efectivo": 499663.7059359251,
+  "efectivo": 1065913.7908812743,
   "comision": 0.0029,
-  "posiciones": {
-    "VESTA.MX": 3749,
-    "TLEVISACPO.MX": 30200
-  },
-  "comisiones_pagadas": 26797.182135836625,
+  "posiciones": {},
+  "comisiones_pagadas": 31667.554213218817,
   "deslizamiento": 0.001,
   "isr": 0.1,
-  "costos": {
-    "VESTA.MX": 67.1209485067337,
-    "TLEVISACPO.MX": 8.332394261479282
-  },
-  "deslizamiento_pagado": 9239.943333878073,
+  "costos": {},
+  "deslizamiento_pagado": 10919.954781719569,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": 2938.448584343889,
-  "impuesto_pendiente": 293.84485843438887
+  "ganancia_anio": 65913.79088127478,
+  "impuesto_pendiente": 6591.379088127478
 }

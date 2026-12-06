@@ -1,29 +1,29 @@
 {
   "nombre": "macro",
-  "efectivo": 492303.49354246445,
+  "efectivo": 511751.2158611155,
   "comision": 0.0029,
   "posiciones": {
-    "BIMBOA.MX": 1098,
-    "OMAB.MX": 313,
-    "GRUMAB.MX": 270,
-    "ASURB.MX": 155,
-    "AMXB.MX": 3405,
-    "ALPEKA.MX": 5772
+    "OMAB.MX": 326,
+    "BIMBOA.MX": 1141,
+    "GRUMAB.MX": 281,
+    "AMXB.MX": 3540,
+    "ASURB.MX": 161,
+    "ALPEKA.MX": 6001
   },
-  "comisiones_pagadas": 90139.84991885534,
+  "comisiones_pagadas": 86682.54137416446,
   "deslizamiento": 0.001,
   "isr": 0.1,
   "costos": {
-    "BIMBOA.MX": 71.00982667570297,
-    "OMAB.MX": 244.09330628498745,
-    "GRUMAB.MX": 285.83857418857167,
-    "ASURB.MX": 518.0047735661426,
-    "AMXB.MX": 24.334606066224858,
+    "OMAB.MX": 244.1016034423923,
+    "BIMBOA.MX": 71.4240845068478,
+    "GRUMAB.MX": 285.82665852496666,
+    "AMXB.MX": 23.845242021409106,
+    "ASURB.MX": 517.9905491903959,
     "ALPEKA.MX": 14.325694842550277
   },
-  "deslizamiento_pagado": 31082.320394232956,
+  "deslizamiento_pagado": 29890.15983224803,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": -30312.112680050508,
-  "impuesto_pendiente": 0.0
+  "ganancia_anio": 6917.63997675015,
+  "impuesto_pendiente": 691.763997675015
 }

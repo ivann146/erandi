@@ -85,7 +85,9 @@ def estrategia_noticias(puntos, posiciones_actuales, tickers_validos, p=None):
     motivos = {}
     conservar = []
     for t in posiciones_actuales:
-        if pts(t) <= p.umbral_venta:
+        if t not in tickers_validos:
+            motivos[t] = "Ya no se puede operar (salió de la lista de emisoras o no tiene precio)"
+        elif pts(t) <= p.umbral_venta:
             motivos[t] = f"Noticias negativas (puntuación {pts(t):+.2f})"
         else:
             conservar.append(t)

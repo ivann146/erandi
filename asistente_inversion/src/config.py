@@ -11,8 +11,9 @@ DIR_ESTADO = RAIZ / "estado"
 DIR_REPORTES = RAIZ / "reportes"
 
 # Emisoras a analizar: ticker de Yahoo Finance -> (nombre, términos de búsqueda de noticias).
-# Lista basada en emisoras del S&P/BMV IPC. Verifícala contra la lista oficial de la BMV
-# (https://www.bmv.com.mx), porque la composición del índice cambia en cada rebalanceo.
+# Las 35 emisoras del S&P/BMV IPC, actualizada con los rebalanceos de marzo y septiembre de 2026.
+# El índice se rebalancea cada marzo y septiembre: hay que revisar la lista oficial de la BMV
+# (https://www.bmv.com.mx) o de S&P Dow Jones Indices después de cada rebalanceo.
 EMISORAS = {
     "AC.MX": ("Arca Continental", '"Arca Continental"'),
     "ALPEKA.MX": ("Alpek", '"Alpek"'),
@@ -24,7 +25,6 @@ EMISORAS = {
     "BOLSAA.MX": ("Grupo BMV", '"Grupo BMV" OR "Bolsa Mexicana de Valores" emisora'),
     "CEMEXCPO.MX": ("Cemex", '"Cemex"'),
     "CHDRAUIB.MX": ("Chedraui", '"Chedraui"'),
-    "CUERVO.MX": ("Becle (José Cuervo)", '"Becle" OR "José Cuervo"'),
     "FEMSAUBD.MX": ("FEMSA", '"FEMSA" -"Coca-Cola FEMSA"'),
     "FUNO11.MX": ("Fibra Uno", '"Fibra Uno" OR FUNO11'),
     "GAPB.MX": ("GAP", '"Grupo Aeroportuario del Pacífico"'),
@@ -47,7 +47,7 @@ EMISORAS = {
     "PINFRA.MX": ("Pinfra", '"Pinfra"'),
     "Q.MX": ("Quálitas", '"Quálitas"'),
     "RA.MX": ("Regional", '"Banregio" OR "Regional" banco'),
-    "TLEVISACPO.MX": ("Televisa", '"Televisa"'),
+    "VOLARA.MX": ("Volaris", '"Volaris" OR "Controladora Vuela"'),
     "VESTA.MX": ("Vesta", '"Corporación Inmobiliaria Vesta" OR "Vesta" nearshoring'),
     "WALMEX.MX": ("Walmart de México", '"Walmex" OR "Walmart de México"'),
 }
@@ -84,11 +84,20 @@ VIX = "^VIX"           # "índice del miedo" de Wall Street
 TICKERS_MACRO = [SP500, USDMXN, VIX]
 ANIOS_HISTORIA = 3     # años de precios que se descargan (el modelo de ML aprende de ellos)
 
+# Emisoras que salieron del IPC: ya no se analizan ni se compran, pero se conservan sus nombres
+# para mostrar noticias y operaciones antiguas. Las carteras que aún las tengan las venden.
+#   Marzo 2026: sale Becle (CUERVO), entra Volaris (VOLAR A).
+#   Septiembre 2026: sale Televisa (TLEVISA CPO), entra Alpek (ALPEK A).
+EMISORAS_ANTERIORES = {
+    "CUERVO.MX": "Becle (José Cuervo)",
+    "TLEVISACPO.MX": "Televisa",
+}
+
 # Clasificación simplificada: emisoras con buena parte de sus ingresos en dólares o fuera de México.
 # Les suele convenir que el peso se debilite. El resto se considera "doméstica".
 EXPORTADORAS = {
     "CEMEXCPO.MX", "GMEXICOB.MX", "ORBIA.MX", "ALPEKA.MX", "PE&OLES.MX", "GCC.MX", "GRUMAB.MX",
-    "BIMBOA.MX", "VESTA.MX", "ASURB.MX", "GAPB.MX", "OMAB.MX", "CUERVO.MX", "AMXB.MX",
+    "BIMBOA.MX", "VESTA.MX", "ASURB.MX", "GAPB.MX", "OMAB.MX", "AMXB.MX",
 }
 
 # --- Cartera macro ---

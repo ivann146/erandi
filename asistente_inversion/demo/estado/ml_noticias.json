@@ -1,21 +1,15 @@
 {
   "nombre": "ml_noticias",
-  "efectivo": 548330.6860098632,
+  "efectivo": 1082629.8817796183,
   "comision": 0.0029,
-  "posiciones": {
-    "VESTA.MX": 4061,
-    "GAPB.MX": 599
-  },
-  "comisiones_pagadas": 57424.23594146298,
+  "posiciones": {},
+  "comisiones_pagadas": 54499.95982245027,
   "deslizamiento": 0.001,
   "isr": 0.1,
-  "costos": {
-    "VESTA.MX": 67.12094850673371,
-    "GAPB.MX": 458.91413757886954
-  },
-  "deslizamiento_pagado": 19801.086225476956,
+  "costos": {},
+  "deslizamiento_pagado": 18793.245517034444,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": 95798.42630545188,
-  "impuesto_pendiente": 9579.842630545189
+  "ganancia_anio": 82629.88177961792,
+  "impuesto_pendiente": 8262.988177961792
 }
