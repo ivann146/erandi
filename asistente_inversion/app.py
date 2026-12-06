@@ -335,14 +335,18 @@ elif pagina == "📰 Termómetro de noticias":
     rango = c2.date_input("Fechas", (max(dmin, dmax - timedelta(days=14)), dmax), min_value=dmin, max_value=dmax)
     imps = c3.multiselect("Calificación", [2, 1, 0, -1, -2], default=[2, 1, -1, -2],
                           format_func=lambda v: f"{v:+d}")
+    solo_oficiales = st.toggle("📢 Solo eventos relevantes (avisos oficiales de las emisoras en la bolsa)")
     f = ev_df[ev_df["impacto"].isin(imps)]
+    if solo_oficiales:
+        f = f[f["fuente"].fillna("").str.startswith("Evento relevante")]
     if em != "Todas":
         f = f[f["ticker"] == em]
     if isinstance(rango, tuple) and len(rango) == 2:
         f = f[(f["fecha_dt"].dt.date >= rango[0]) & (f["fecha_dt"].dt.date <= rango[1])]
     f = f.sort_values("fecha_dt", ascending=False).assign(
         emisora=lambda x: x["ticker"].map(nombre),
-        tono=lambda x: x["impacto"].map(lambda v: color_impacto(v) + f" {v:+d}"))
+        tono=lambda x: x["impacto"].map(lambda v: color_impacto(v) + f" {v:+d}"),
+        fuente=lambda x: x["fuente"].fillna("").map(lambda v: f"📢 {v}" if v.startswith("Evento relevante") else v))
     c1, c2 = st.columns([3, 1])
     c1.caption(f"{len(f)} noticias")
     vista = c2.radio("Vista", ["Tarjetas", "Tabla"], horizontal=True, label_visibility="collapsed")
@@ -352,7 +356,9 @@ elif pagina == "📰 Termómetro de noticias":
         pag = st.number_input(f"Página (de {paginas})", 1, paginas, 1) if paginas > 1 else 1
         for _, ev in f.iloc[(pag - 1) * POR_PAGINA: pag * POR_PAGINA].iterrows():
             with st.container(border=True):
-                enlace = f" · [abrir noticia ↗]({ev['enlace']})" if ev.get("enlace") else ""
+                oficial = str(ev.get("fuente", "")).startswith("📢")
+                enlace = (f" · [{'ver documento' if oficial else 'abrir noticia'} ↗]({ev['enlace']})"
+                          if ev.get("enlace") else "")
                 st.markdown(f"**{ev['tono']}** · **{ev['emisora']}** · {ev['fecha']} · "
                             f"{texto_md(ev.get('fuente', ''))}{enlace}")
                 st.markdown(f"##### {texto_md(ev['titulo'])}")

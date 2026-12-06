@@ -35,6 +35,7 @@ from cartera import Cartera
 from estrategias import (_a_fecha, estrategia_indice, estrategia_momentum, estrategia_noticias,
                          puntuacion_noticias)
 from noticias import buscar_noticias
+import eventos_bmv
 from macro import estrategia_macro, senales_macro
 from ml import entrenar_y_predecir, estrategia_ml, estrategia_ml_noticias
 from metricas import costo_promedio
@@ -87,9 +88,44 @@ def actualizar_noticias(emisoras, analizador):
     vistas = {(e["id"], e["ticker"]) for e in previas}
     nuevas, errores = [], 0
 
+    def analizar(n, ticker, nombre):
+        nonlocal errores
+        vistas.add((n["id"], ticker))
+        try:
+            ev = analizador.evaluar(n, nombre)
+        except Exception as e:
+            print(f"  ! Error analizando '{n['titulo'][:60]}': {e}", file=sys.stderr)
+            errores += 1
+            return
+        nuevas.append({**n, **ev, "ticker": ticker})
+        marca = "📢" if n.get("fuente") == eventos_bmv.FUENTE else "  "
+        print(f"  [{ev['impacto']:+d}] {marca} {ticker:14s} {n['titulo'][:80]}")
+
+    # 1) Eventos relevantes oficiales (una sola consulta para todas las emisoras).
+    try:
+        eventos, tramites = eventos_bmv.eventos_relevantes(list(emisoras), dias=C.DIAS_NOTICIAS)
+        print(f"  Eventos relevantes: {sum(map(len, eventos.values()))} útiles, {tramites} de trámite descartados")
+    except Exception as e:
+        print(f"  ! No se pudieron leer los eventos relevantes de BIVA: {e}", file=sys.stderr)
+        eventos, errores = {}, errores + 1
+    for ticker, lista in eventos.items():
+        for n in lista:
+            if (n["id"], ticker) not in vistas:
+                analizar(n, ticker, emisoras[ticker][0])
+
+    # Titulares de eventos de los últimos días, para no contar dos veces la misma
+    # noticia cuando Google Noticias repite el aviso oficial.
+    hace = datetime.now(timezone.utc) - timedelta(days=3)
+    oficiales = {}
+    for e in previas + nuevas:
+        if e.get("fuente") == eventos_bmv.FUENTE and _a_fecha(e["fecha"]) >= hace:
+            oficiales.setdefault(e["ticker"], []).append(e["titulo"])
+
+    # 2) Google Noticias.
     busquedas = [(t, nombre, consulta) for t, (nombre, consulta) in emisoras.items()]
     busquedas += [("MERCADO", "la Bolsa Mexicana de Valores en general", q) for q in C.BUSQUEDAS_MERCADO]
 
+    repetidas = 0
     for ticker, nombre, consulta in busquedas:
         try:
             encontradas = buscar_noticias(consulta, dias=C.DIAS_NOTICIAS, maximo=C.MAX_NOTICIAS_POR_EMISORA)
@@ -100,17 +136,14 @@ def actualizar_noticias(emisoras, analizador):
         for n in encontradas:
             if (n["id"], ticker) in vistas:
                 continue
-            vistas.add((n["id"], ticker))
-            try:
-                ev = analizador.evaluar(n, nombre)
-            except Exception as e:
-                print(f"  ! Error analizando '{n['titulo'][:60]}': {e}", file=sys.stderr)
-                errores += 1
+            if any(eventos_bmv.parecidas(n["titulo"], t) for t in oficiales.get(ticker, [])):
+                vistas.add((n["id"], ticker))
+                repetidas += 1
                 continue
-            fila = {**n, **ev, "ticker": ticker}
-            nuevas.append(fila)
-            print(f"  [{ev['impacto']:+d}] {ticker:14s} {n['titulo'][:80]}")
+            analizar(n, ticker, nombre)
         time.sleep(0.5)  # no saturar a Google Noticias
+    if repetidas:
+        print(f"  {repetidas} noticias omitidas por repetir un evento relevante")
 
     anexar_csv(ARCH_EVAL, nuevas, CAMPOS_EVAL)
     todas = previas + nuevas
