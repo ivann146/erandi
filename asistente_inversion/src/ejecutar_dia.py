@@ -48,6 +48,7 @@ ARCH_HIST = C.DIR_DATOS / "historial.csv"
 ARCH_ORDENES = C.DIR_ESTADO / "ordenes_manana.json"
 ARCH_ML = C.DIR_ESTADO / "ml_estado.json"
 ARCH_BLOQUEOS = C.DIR_ESTADO / "bloqueos.json"
+ARCH_DESCARTADOS = C.DIR_ESTADO / "eventos_descartados.txt"  # avisos de trámite (según su texto)
 CAMPOS_OPS = ["fecha", "cartera", "ticker", "tipo", "acciones", "precio", "monto", "comision", "motivo"]
 ZONA_MX = ZoneInfo("America/Mexico_City")
 CAMPOS_EVAL = ["id", "ticker", "fecha", "titulo", "fuente", "enlace",
@@ -86,6 +87,7 @@ def anexar_csv(ruta, filas, campos):
 def actualizar_noticias(emisoras, analizador):
     previas = leer_csv(ARCH_EVAL)
     vistas = {(e["id"], e["ticker"]) for e in previas}
+    descartados = set(ARCH_DESCARTADOS.read_text().split()) if ARCH_DESCARTADOS.exists() else set()
     nuevas, errores = [], 0
 
     def analizar(n, ticker, nombre):
@@ -110,8 +112,18 @@ def actualizar_noticias(emisoras, analizador):
         eventos, errores = {}, errores + 1
     for ticker, lista in eventos.items():
         for n in lista:
-            if (n["id"], ticker) not in vistas:
-                analizar(n, ticker, emisoras[ticker][0])
+            if (n["id"], ticker) in vistas or n["id"] in descartados:
+                continue
+            try:
+                if not eventos_bmv.leer_detalle(n):
+                    C.DIR_ESTADO.mkdir(exist_ok=True)
+                    with open(ARCH_DESCARTADOS, "a") as f:
+                        f.write(n["id"] + "\n")
+                    print(f"  ·      {ticker:14s} trámite (según el texto): {n['titulo'][:60]}")
+                    continue
+            except Exception as e:  # sin PDF, la IA califica solo con el título
+                print(f"  ! No se pudo leer el documento de '{n['titulo'][:50]}': {e}", file=sys.stderr)
+            analizar(n, ticker, emisoras[ticker][0])
 
     # Titulares de eventos de los últimos días, para no contar dos veces la misma
     # noticia cuando Google Noticias repite el aviso oficial.

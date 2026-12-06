@@ -14,7 +14,7 @@ para medir si de verdad acierta.
 Cada día hábil, después del cierre de la Bolsa:
 
 1. **📰 Lee noticias** de dos lugares:
-   - **📢 Eventos relevantes:** los avisos oficiales que las 35 emisoras del IPC publican en la bolsa (dividendos, ventas de negocios, cambios de directivos, reportes de tráfico…). Se leen del banco de información de BIVA, que publica los de todas las emisoras, también las de la BMV. Es la fuente oficial y suele salir antes que la prensa. Los avisos de puro trámite (auditor externo, "movimientos inusitados", convocatorias…) se descartan antes de pasar a la IA.
+   - **📢 Eventos relevantes:** los avisos oficiales que las 35 emisoras del IPC publican en la bolsa (dividendos, ventas de negocios, cambios de directivos, reportes de tráfico…). Se leen del banco de información de BIVA, que publica los de todas las emisoras, también las de la BMV. Es la fuente oficial y suele salir antes que la prensa. De cada aviso se lee el PDF (primeras 4 páginas) y la IA recibe el tipo de evento y el inicio del texto, no solo el título. Los avisos de puro trámite (auditor externo, "movimientos inusitados", convocatorias…) se descartan antes de pasar a la IA, ya sea por su título o por su texto.
    - **Google Noticias** (español de México) sobre las mismas emisoras y sobre la economía en general (Bolsa, Banxico, peso-dólar). Si una nota solo repite un evento relevante ya leído, se omite para no contar dos veces lo mismo.
 2. **🧠 La IA juzga cada noticia** con un criterio fijo (archivo `src/analizador.py`):
 
@@ -228,7 +228,7 @@ Si hay algo en rojo o amarillo, el panel principal muestra un aviso.
 
 ## Limitaciones conocidas
 
-- **Eventos relevantes:** se leen de la misma lista que usa la página de BIVA por dentro, no de un servicio oficial para programas; si BIVA la cambia, esa parte falla (queda anotado en 🩺 Estado del sistema) y el sistema sigue solo con Google Noticias. La IA califica solo el título del aviso, no el PDF completo. BIVA guarda algunas horas en formato de 12 horas; se corrigen con la marca de tiempo del documento.
+- **Eventos relevantes:** se leen de la misma lista que usa la página de BIVA por dentro, no de un servicio oficial para programas; si BIVA la cambia, esa parte falla (queda anotado en 🩺 Estado del sistema) y el sistema sigue solo con Google Noticias. La IA lee solo el inicio del aviso (unos 1,200 caracteres), no el documento completo; si el PDF no se puede leer, califica solo con el título. BIVA guarda algunas horas en formato de 12 horas; se corrigen con la marca de tiempo del documento.
 
 - Solo lee **títulos y resúmenes** de las noticias, no el artículo completo.
 - El modelo de 3B parámetros es pequeño: entiende bien el español, pero a veces se equivoca. El reporte muestra su razonamiento para que lo puedas revisar.

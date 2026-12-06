@@ -8,6 +8,7 @@ Ojo: es la misma lista que usa la página de BIVA por dentro, no un servicio
 pensado para programas. Si BIVA la cambia, esto falla y la corrida sigue con
 Google Noticias (el error queda anotado en el Estado del sistema).
 """
+import io
 import json
 import re
 import unicodedata
@@ -109,7 +110,13 @@ def eventos_relevantes(tickers, dias=2, cuantos=150, ahora=None):
         if es_tramite(titulo):
             tramites += 1
             continue
-        resultado.setdefault(ticker, []).append({
+        lista = resultado.setdefault(ticker, [])
+        # Algunas emisoras suben el mismo aviso en español y en inglés al mismo
+        # tiempo: si ya hay uno de la misma emisora con menos de 5 minutos de
+        # diferencia, es una traducción y no se cuenta dos veces.
+        if any(abs(datetime.fromisoformat(n["fecha"]) - fecha) < timedelta(minutes=5) for n in lista):
+            continue
+        lista.append({
             "id": f"biva-{ev.get('idDocumento') or ev.get('id')}",
             "fecha": fecha.isoformat(timespec="minutes"),
             "titulo": titulo,
@@ -118,6 +125,53 @@ def eventos_relevantes(tickers, dias=2, cuantos=150, ahora=None):
             "enlace": _enlace(ev),
         })
     return resultado, tramites
+
+
+def _texto_pdf(datos, paginas=4):
+    from pypdf import PdfReader  # solo se necesita aquí
+    lector = PdfReader(io.BytesIO(datos))
+    return " ".join((p.extract_text() or "") for p in lector.pages[:paginas])
+
+
+def limpiar_aviso(texto):
+    """Del texto del PDF, saca el tipo de evento y el cuerpo del aviso.
+
+    Los PDF de BIVA tienen una portada fija (clave, razón social, tipo de evento,
+    asunto…) y después el texto que escribió la emisora. Regresa (tipo, cuerpo).
+    """
+    texto = " ".join(texto.split())
+    texto = re.sub(r"Bolsa Institucional de Valores, S\.A\. de C\.V\..*?EVENTO RELEVANTE Página \d+ ?", " ", texto)
+    texto = texto.replace("Documento adjunto", " ")
+    tipo = ""
+    m = re.search(r"TIPO DE EVENTO RELEVANTE (.*?) DETALLE DEL EVENTO", texto)
+    if m:
+        tipo = m.group(1).strip()
+    m = re.search(r"MERCADO EXTERIOR(.*?)EVENTO RELEVANTE (.*)", texto)
+    cuerpo = m.group(2) if m else texto
+    return tipo, " ".join(cuerpo.split())
+
+
+def leer_detalle(noticia, largo=1200):
+    """Agrega a la noticia el texto del aviso (del PDF) para que la IA lo califique mejor.
+
+    Regresa False si el texto revela que es un aviso de trámite (por ejemplo, un
+    título que solo dice "EVENTO RELEVANTE" pero trata de movimientos inusitados).
+    Si el PDF no se puede leer, la noticia se queda solo con el título.
+    """
+    url = noticia.get("enlace", "")
+    if not url.lower().endswith(".pdf"):
+        return True
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (asistente-inversion)"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        datos = resp.read(15_000_000)
+    tipo, cuerpo = limpiar_aviso(_texto_pdf(datos))
+    if es_tramite(cuerpo[:250]):
+        return False
+    if cuerpo:
+        corte = cuerpo[:largo].rsplit(" ", 1)[0] + ("…" if len(cuerpo) > largo else "")
+        tipo = tipo if len(tipo) <= 120 else tipo[:120].rsplit(" ", 1)[0] + "…"
+        noticia["resumen"] = (f"Tipo de evento: {tipo}. " if tipo else "") + "Texto del aviso: " + corte
+    return True
 
 
 def parecidas(a, b, minimo=0.6):
