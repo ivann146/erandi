@@ -39,6 +39,7 @@ from macro import estrategia_macro, senales_macro
 from ml import entrenar_y_predecir, estrategia_ml, estrategia_ml_noticias
 from metricas import costo_promedio
 from precios import descargar, futuros_noche, precios_intradia
+import resumen
 
 ARCH_EVAL = C.DIR_DATOS / "evaluaciones.csv"
 ARCH_OPS = C.DIR_DATOS / "operaciones.csv"
@@ -494,6 +495,25 @@ def _main(info):
     (C.DIR_REPORTES / f"{fecha_precio}.md").write_text(texto, encoding="utf-8")
     (C.DIR_REPORTES / "ULTIMO.md").write_text(texto, encoding="utf-8")
     print(f"   Listo: reportes/{fecha_precio}.md")
+
+    # Los viernes, además, el resumen de la semana.
+    if datetime.now(ZONA_MX).weekday() == 4:
+        escribir_resumen_semanal(fecha_precio, evaluaciones, carteras)
+
+
+def escribir_resumen_semanal(fecha_precio, evaluaciones, carteras):
+    hist = pd.DataFrame(leer_csv(ARCH_HIST))
+    if hist.empty:
+        return
+    ops = pd.DataFrame(leer_csv(ARCH_OPS))
+    ruta_precios = C.DIR_DATOS / "precios.csv"
+    precios = pd.read_csv(ruta_precios, index_col=0, parse_dates=True) if ruta_precios.exists() else pd.DataFrame()
+    corridas = pd.DataFrame(leer_csv(C.DIR_DATOS / "corridas.csv"))
+    r = resumen.calcular(hist, ops, evaluaciones, precios, fecha_precio, corridas)
+    texto = resumen.a_markdown(r, None, {n: c.posiciones for n, c in carteras.items()}, precios)
+    ruta = C.DIR_REPORTES / f"semana_{fecha_precio}.md"
+    ruta.write_text(texto, encoding="utf-8")
+    print(f"   Resumen semanal: reportes/{ruta.name}")
 
 
 # ---------------------------------------------------------------- 5: reporte

@@ -176,6 +176,18 @@ Para correr la revisión de la mañana en tu computadora:
 python src/ejecutar_dia.py --modo manana
 ```
 
+## 📅 Resumen semanal
+
+Cada viernes, la corrida de la tarde guarda `reportes/semana_AAAA-MM-DD.md` con:
+
+- 🏆 Qué cartera ganó y cuál perdió la semana, contra el IPC.
+- 💡 Qué acciones tenía la ganadora y cuánto subieron.
+- 📈 Las acciones del IPC que más subieron y bajaron.
+- 📰 Las noticias más importantes.
+- 🔁 Operaciones y comisiones de cada cartera, ⚡ movimientos de emergencia y 🩺 salud de las corridas.
+
+La sección **📅 Resumen semanal** de la interfaz muestra lo mismo con gráficas, permite elegir cualquier semana anterior y descargar el resumen.
+
 ## 💸 Costos que se simulan
 
 Para que los resultados no salgan más optimistas que la realidad, cada cartera paga:

@@ -19,6 +19,7 @@ from estrategias import Parametros, _a_fecha, puntuacion_noticias  # noqa: E402
 from metricas import (CONFIANZA_EXIGIDA, acierto, costo_promedio, curvas, riesgo,  # noqa: E402
                       suerte_o_habilidad, veredicto)
 from simulacion import simular  # noqa: E402
+import resumen  # noqa: E402
 
 st.set_page_config(page_title="Erandi · Asistente de inversión IA", page_icon="📈", layout="wide")
 
@@ -119,7 +120,7 @@ PRECIOS = D["precios"]
 HIST = D["historial"]
 OPS = D["operaciones"]
 
-pagina = st.sidebar.radio("Sección", ["🏠 Panel principal", "📰 Termómetro de noticias", "💼 Cartera",
+pagina = st.sidebar.radio("Sección", ["🏠 Panel principal", "📅 Resumen semanal", "📰 Termómetro de noticias", "💼 Cartera",
                                        "🔁 Operaciones", "🎯 ¿La IA acierta?", "🎲 ¿Suerte o habilidad?", "🧠🤖 ML vs. noticias",
                                        "⚙️ Laboratorio", "🩺 Estado del sistema"])
 st.sidebar.divider()
@@ -870,3 +871,94 @@ como ✅ (con pocos datos el método es un poco optimista).
 **Los "días que faltan"** suponen que la ventaja se mantendrá igual, lo cual casi nunca pasa: tómalos como
 una idea del orden de magnitud, no como una fecha exacta.
 """)
+
+
+# ================================================================ RESUMEN SEMANAL
+elif pagina == "📅 Resumen semanal":
+    st.title("📅 Resumen semanal")
+    semanas = resumen.semanas_disponibles(HIST)
+    if not semanas:
+        st.info("Todavía no hay datos.")
+        st.stop()
+    fin = st.selectbox("Semana", semanas,
+                       format_func=lambda f: f"{f - timedelta(days=f.weekday()):%d/%m} al {f:%d/%m/%Y}"
+                       + ("  (la más reciente)" if f == semanas[0] else ""))
+    nombres_cortos = {k: v for k, v in NOMBRES_CARTERA.items() if k != "IPC"}
+    R = resumen.calcular(HIST, OPS, EVS, PRECIOS, fin, CORRIDAS if fuente == "Datos reales" else None,
+                         nombres_cortos)
+    cart = R["carteras"]
+    if cart.empty:
+        st.info("No hay datos de carteras en esa semana.")
+        st.stop()
+
+    gan, per = cart.iloc[0], cart.iloc[-1]
+    c1, c2, c3 = st.columns(3)
+    c1.metric("🏆 Ganó la semana", gan["nombre"], f"{gan['semana']:+.2%}")
+    c2.metric("📉 Perdió más", per["nombre"], f"{per['semana']:+.2%}")
+    c3.metric("🇲🇽 IPC", f"{R['ipc']:+.2%}" if R["ipc"] is not None else "-")
+
+    barras = cart[["nombre", "semana"]].copy()
+    if R["ipc"] is not None:
+        barras = pd.concat([barras, pd.DataFrame([{"nombre": NOMBRES_CARTERA["IPC"], "semana": R["ipc"]}])])
+    barras = barras.sort_values("semana")
+    fig = px.bar(barras, x="semana", y="nombre", orientation="h", color="nombre", color_discrete_map=COLORES,
+                 text=barras["semana"].map("{:+.2%}".format), labels={"semana": "Rendimiento de la semana",
+                                                                     "nombre": ""})
+    fig.add_vline(x=0, line_color="gray")
+    fig.update_layout(showlegend=False, xaxis_tickformat=".1%", height=60 + 45 * len(barras))
+    st.plotly_chart(fig, width="stretch")
+    nuevas = cart[cart["empezo_esta_semana"]]["nombre"].tolist()
+    if nuevas:
+        st.caption("Empezaron esta semana (se miden desde su capital inicial): " + ", ".join(nuevas))
+
+    if fin == semanas[0] and gan["cartera"] in D["carteras"]:
+        st.subheader(f"💡 ¿Qué tenía la ganadora ({gan['nombre']})?")
+        pos = D["carteras"][gan["cartera"]]["posiciones"]
+        acc = R["acciones"].set_index("ticker")["cambio"] if not R["acciones"].empty else pd.Series(dtype=float)
+        if not pos:
+            st.write("Estaba en efectivo.")
+        else:
+            st.write(" · ".join(f"**{nombre(t)}** {acc.get(t, float('nan')):+.1%}"
+                                for t in sorted(pos, key=lambda t: -acc.get(t, 0))))
+
+    if not R["acciones"].empty:
+        st.subheader("📈 Acciones del IPC en la semana")
+        a = R["acciones"].assign(emisora=lambda x: x["ticker"].map(nombre))
+        extremos = pd.concat([a.head(5), a.tail(5)]).drop_duplicates("ticker").sort_values("cambio")
+        fig = px.bar(extremos, x="cambio", y="emisora", orientation="h", color="cambio",
+                     color_continuous_scale="RdYlGn", range_color=[-0.08, 0.08],
+                     text=extremos["cambio"].map("{:+.1%}".format), labels={"cambio": "", "emisora": ""},
+                     title="Las 5 que más subieron y las 5 que más bajaron")
+        fig.update_layout(coloraxis_showscale=False, xaxis_tickformat=".0%", height=420)
+        st.plotly_chart(fig, width="stretch")
+
+    if R["noticias"]:
+        st.subheader(f"📰 Noticias más importantes ({R.get('n_noticias', 0)} con impacto)")
+        for e in R["noticias"]:
+            enlace = f" [↗]({e['enlace']})" if e.get("enlace") else ""
+            st.markdown(f"{color_impacto(int(e['impacto']))} **[{int(e['impacto']):+d}] {nombre(e['ticker'])}:** "
+                        f"{texto_md(e['titulo'])}{enlace}")
+
+    c1, c2 = st.columns(2)
+    with c1:
+        st.subheader("🔁 Operaciones")
+        if R["operaciones"].empty:
+            st.write("Ninguna cartera operó.")
+        else:
+            st.dataframe(R["operaciones"].assign(cartera=lambda x: x["cartera"].map(
+                lambda c: NOMBRES_CARTERA.get(c, c))), hide_index=True, width="stretch",
+                column_config={"comisiones": st.column_config.NumberColumn("Comisiones", format="$%,.0f")})
+    with c2:
+        st.subheader("⚡ Emergencias y 🩺 sistema")
+        if R["emergencias"].empty:
+            st.write("Sin movimientos de emergencia.")
+        for _, o in R["emergencias"].iterrows():
+            st.write(f"{o['fecha']:%d/%m} {o['tipo'].lower()} de {nombre(o['ticker'])}: {o['motivo']}")
+        if R["corridas"]:
+            c = R["corridas"]
+            (st.success if not c["fallas"] else st.error)(
+                f"{c['total']} corridas automáticas, " + ("todas bien." if not c["fallas"] else f"{c['fallas']} con falla."))
+
+    texto = resumen.a_markdown(R, nombres_cortos, {n: d["posiciones"] for n, d in D["carteras"].items()}
+                               if fin == semanas[0] else None, PRECIOS)
+    st.download_button("⬇️ Descargar este resumen (Markdown)", texto, file_name=f"resumen_semana_{fin}.md")
