@@ -132,10 +132,21 @@ def guardar_precios(cierres):
 # ---------------------------------------------------------------- 4: carteras
 def cargar_carteras():
     C.DIR_ESTADO.mkdir(exist_ok=True)
-    carteras = {}
+    carteras, ops = {}, None
     for nombre in CARTERAS:
         ruta = C.DIR_ESTADO / f"{nombre}.json"
-        carteras[nombre] = Cartera.cargar(ruta) if ruta.exists() else Cartera(nombre, C.CAPITAL_INICIAL, C.COMISION)
+        c = Cartera.cargar(ruta) if ruta.exists() else Cartera(nombre, C.CAPITAL_INICIAL, C.COMISION)
+        # Carteras creadas antes de que se llevara el costo de compra: reconstruirlo con sus operaciones.
+        faltan = [t for t in c.posiciones if t not in c.costos]
+        if faltan:
+            if ops is None:
+                filas = leer_csv(ARCH_OPS)
+                ops = pd.DataFrame(filas) if filas else pd.DataFrame(columns=CAMPOS_OPS)
+            costos = costo_promedio(ops, nombre) if not ops.empty else {}
+            for t in faltan:
+                if t in costos:
+                    c.costos[t] = costos[t] * (1 + c.comision)
+        carteras[nombre] = c
     return carteras
 
 
@@ -209,7 +220,7 @@ def ejecutar_ordenes_manana(carteras, aperturas, fecha_precio):
     resultado = []
     for nombre, o in ordenes["carteras"].items():
         motivos = {t: "🌅 " + m + " (apertura)" for t, m in o["motivos"].items()}
-        ops = carteras[nombre].rebalancear(o["objetivo"], precios_ap, motivos)
+        ops = carteras[nombre].rebalancear(o["objetivo"], precios_ap, motivos, fecha=fecha_precio)
         resultado += [{**op, "fecha": fecha_precio} for op in ops]
         print(f"   {nombre}: {len(ops)} operaciones de la mañana al precio de apertura")
     return resultado
@@ -327,7 +338,7 @@ def corrida_hora(emisoras, evaluaciones, nuevas):
     objetivo, motivos, vendidas = reglas_emergencia(ia, precios, cierre_ayer, costos, urgentes, puntos,
                                                     bloqueos, hora)
     if objetivo is not None:
-        ops = ia.rebalancear(objetivo, precios, motivos)
+        ops = ia.rebalancear(objetivo, precios, motivos, fecha=hoy)
         operaciones += [{**o, "fecha": hoy} for o in ops]
         hasta = (ahora.date() + timedelta(days=C.DIAS_BLOQUEO)).isoformat()
         bloqueos.update({t: hasta for t in vendidas})
@@ -450,7 +461,8 @@ def _main(info):
                             f"exactitud {ml_met['exactitud']:.0%} (azar ≈ 50%).")
         for nombre, (objetivo, motivos) in objetivos.items():
             cartera = carteras[nombre]
-            operaciones += [{**o, "fecha": fecha_precio} for o in cartera.rebalancear(objetivo, precios, motivos)]
+            operaciones += [{**o, "fecha": fecha_precio} for o in cartera.rebalancear(objetivo, precios, motivos,
+                                                                                        fecha=fecha_precio)]
         for nombre, cartera in carteras.items():
             cartera.guardar(C.DIR_ESTADO / f"{nombre}.json")
             resumen.append({"fecha": fecha_precio, "cartera": nombre,

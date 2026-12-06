@@ -380,12 +380,28 @@ elif pagina == "💼 Cartera":
         filas.append({"emisora": nombre(t), "ticker": t, "acciones": n, "costo promedio": costo,
                       "precio actual": pr, "valor": n * pr, "ganancia %": pr / costo - 1 if costo else None})
     pos = pd.DataFrame(filas)
-    total = datos_c["efectivo"] + (pos["valor"].sum() if not pos.empty else 0)
+    pendiente = datos_c.get("impuesto_pendiente", 0.0)
+    total = datos_c["efectivo"] + (pos["valor"].sum() if not pos.empty else 0) - pendiente
 
-    c1, c2, c3 = st.columns(3)
-    c1.metric("Valor total", f"${total:,.0f}", f"{total / C.CAPITAL_INICIAL - 1:+.2%} desde el inicio")
+    c1, c2 = st.columns(2)
+    c1.metric("Valor total", f"${total:,.0f}", f"{total / C.CAPITAL_INICIAL - 1:+.2%} desde el inicio",
+              help="Lo que valdría si se vendiera todo hoy, ya descontando el impuesto pendiente del año.")
     c2.metric("Efectivo", f"${datos_c['efectivo']:,.0f}")
-    c3.metric("Comisiones pagadas", f"${datos_c.get('comisiones_pagadas', 0):,.0f}")
+
+    st.markdown("**💸 Lo que se ha ido en costos**")
+    comis = datos_c.get("comisiones_pagadas", 0.0)
+    desl = datos_c.get("deslizamiento_pagado", 0.0)
+    isr = datos_c.get("impuestos_pagados", 0.0) + pendiente
+    k1, k2, k3, k4 = st.columns(4)
+    k1.metric("Comisiones", f"${comis:,.0f}", help=f"{C.COMISION:.3%} por operación (0.25% + IVA).")
+    k2.metric("Deslizamiento", f"${desl:,.0f}",
+              help=f"Se compra {C.DESLIZAMIENTO:.1%} más caro y se vende {C.DESLIZAMIENTO:.1%} más barato que el "
+                   "precio visto, como pasa en la realidad.")
+    k3.metric("Impuesto (ISR 10%)", f"${isr:,.0f}",
+              help="10% de la ganancia neta del año por vender acciones (las pérdidas del año se restan). "
+                   f"Pendiente de este año: ${pendiente:,.0f}.")
+    k4.metric("Total de costos", f"${comis + desl + isr:,.0f}",
+              f"{-(comis + desl + isr) / C.CAPITAL_INICIAL:.2%} del capital", delta_color="off")
 
     c1, c2 = st.columns([2, 3])
     with c1:

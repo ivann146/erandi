@@ -176,6 +176,20 @@ Para correr la revisión de la mañana en tu computadora:
 python src/ejecutar_dia.py --modo manana
 ```
 
+## 💸 Costos que se simulan
+
+Para que los resultados no salgan más optimistas que la realidad, cada cartera paga:
+
+| Costo | Cuánto | Cómo |
+|---|---|---|
+| Comisión de la casa de bolsa | 0.25% + IVA | En cada compra y venta |
+| Deslizamiento (*slippage*) | 0.1% | Se compra 0.1% más caro y se vende 0.1% más barato que el precio visto |
+| Impuesto (ISR) | 10% de la ganancia neta del año | Las pérdidas del mismo año se restan. El impuesto pendiente se descuenta del valor de la cartera y se paga al cambiar de año |
+
+Simplificaciones: no se actualiza el costo de compra por inflación, no se arrastran pérdidas de un año a otro y no se simulan los dividendos por separado (los precios ajustados de Yahoo ya los incluyen, sin su impuesto). La página **💼 Cartera** muestra cuánto se ha ido en cada costo.
+
+En los datos de ejemplo, estos costos restan entre 2 y 3 puntos a las carteras que operan mucho; la de Wall Street + macro pasa de ganar (+1.9%) a perder (−1.4%).
+
 ## 🎲 ¿Suerte o habilidad?
 
 En pocas semanas cualquier cartera puede ir ganando por pura suerte. La sección **🎲 ¿Suerte o habilidad?** compara cada estrategia contra el Índice (o el IPC):

@@ -1,14 +1,29 @@
 {
   "nombre": "noticias_ia",
-  "efectivo": 16072.074586515198,
+  "efectivo": 16529.95376721004,
   "comision": 0.0029,
   "posiciones": {
-    "ALSEA.MX": 3570,
-    "BIMBOA.MX": 3128,
-    "GRUMAB.MX": 771,
-    "PINFRA.MX": 614,
-    "ALPEKA.MX": 13686,
-    "RA.MX": 1448
+    "ALSEA.MX": 3558,
+    "BIMBOA.MX": 3113,
+    "GRUMAB.MX": 757,
+    "PINFRA.MX": 609,
+    "ALPEKA.MX": 13691,
+    "RA.MX": 1423
   },
-  "comisiones_pagadas": 27398.555191393083
+  "comisiones_pagadas": 27269.418306260628,
+  "deslizamiento": 0.001,
+  "isr": 0.1,
+  "costos": {
+    "ALSEA.MX": 41.76235910816574,
+    "BIMBOA.MX": 55.34516794928397,
+    "GRUMAB.MX": 270.652227967337,
+    "PINFRA.MX": 311.1361564987701,
+    "ALPEKA.MX": 14.707177102041433,
+    "RA.MX": 152.49284438266295
+  },
+  "deslizamiento_pagado": 9402.300893486383,
+  "impuestos_pagados": 0.0,
+  "anio": 2026,
+  "ganancia_anio": 150128.87043978856,
+  "impuesto_pendiente": 15012.887043978857
 }

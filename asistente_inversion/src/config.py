@@ -111,3 +111,7 @@ DIAS_BLOQUEO = 5            # tras una venta de emergencia, no recomprar esa emi
 # --- Cartera "Machine learning + noticias" (pesos fijados de antemano; NO ajustarlos según resultados) ---
 ML_BONO_NOTICIAS = 0.03     # cada punto de noticias (escala -2..+2) suma/resta 3 puntos a la probabilidad
 ML_VETO_NOTICIAS = -1.0     # con noticias de -1 o menos no se compra, diga lo que diga el modelo
+
+# --- Costos realistas ---
+DESLIZAMIENTO = 0.001       # 0.1%: se compra un poco más caro y se vende un poco más barato que el precio visto
+ISR_GANANCIAS = 0.10        # impuesto del 10% sobre la ganancia neta anual por venta de acciones en la BMV

@@ -82,7 +82,7 @@ def simular(evaluaciones, cierres, tickers, inicio=None, p=None,
         for nombre, cartera in carteras.items():
             if nombre in objetivos:  # si el modelo no decide hoy, conserva sus posiciones
                 objetivo, motivos = objetivos[nombre]
-                operaciones += [{**o, "fecha": f} for o in cartera.rebalancear(objetivo, precios, motivos)]
+                operaciones += [{**o, "fecha": f} for o in cartera.rebalancear(objetivo, precios, motivos, fecha=f)]
             historial.append({"fecha": f, "cartera": nombre, "valor": round(cartera.valor(precios), 2),
                               "efectivo": round(cartera.efectivo, 2), "posiciones": len(cartera.posiciones),
                               "ipc": round(float(precios.get(indice, float("nan"))), 2)})
