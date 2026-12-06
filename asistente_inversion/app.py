@@ -20,7 +20,7 @@ from metricas import (CONFIANZA_EXIGIDA, acierto, costo_promedio, curvas, riesgo
                       suerte_o_habilidad, veredicto)
 from simulacion import simular  # noqa: E402
 
-st.set_page_config(page_title="Asistente de inversión IA", page_icon="📈", layout="wide")
+st.set_page_config(page_title="Erandi · Asistente de inversión IA", page_icon="📈", layout="wide")
 
 NOMBRES_CARTERA = {"noticias_ia": "🤖 IA con noticias", "macro": "🌎 Wall Street + macro",
                    "ml": "🧠 Machine learning", "ml_noticias": "🧠🤖 Machine learning + noticias",
@@ -100,7 +100,8 @@ def hay_datos(base):
 
 
 # ---------------------------------------------------------------- barra lateral
-st.sidebar.title("📈 Asistente de inversión IA")
+st.sidebar.title("🌅 Erandi")
+st.sidebar.markdown("**Asistente de inversión IA**  \n*Erandi: \"amanecer\" en purépecha*")
 st.sidebar.caption("Bolsa Mexicana · dinero ficticio")
 opciones = [n for n, b in FUENTES_DATOS.items() if hay_datos(b)]
 if not opciones:

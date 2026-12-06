@@ -1,4 +1,7 @@
-# 🤖📈 Asistente de inversión con IA (Bolsa Mexicana)
+# 🌅 Erandi: asistente de inversión con IA (Bolsa Mexicana)
+
+> *Erandi* significa "amanecer" en purépecha, la lengua de Michoacán: como la revisión que hace cada
+> mañana antes de que abra la Bolsa.
 
 Un asistente que **lee noticias**, usa un **modelo de inteligencia artificial gratuito y local** para
 juzgar si cada noticia **beneficia o perjudica** a una acción, y **opera solo con dinero ficticio**
