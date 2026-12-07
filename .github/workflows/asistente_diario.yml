@@ -1,4 +1,5 @@
 name: Asistente de inversión (simulación diaria)
+#horario activado por el dueño
 
 on:
   schedule:
