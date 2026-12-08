@@ -1,0 +1,2 @@
+inicio_utc,fin_utc,modo,estado,analizador,noticias_nuevas,errores_noticias,fecha_precios,operaciones,mensaje
+2026-12-08T02:59:20+00:00,2026-12-08T03:39:22+00:00,manana,ok,ollama:qwen2.5:3b,208,0,,,Órdenes para la apertura. Dólar +5.1% en 20 días → exportadoras (peso débil) · futuros S&P en la noche -0.9% · VIX 23 · se invierte 100%
