@@ -49,3 +49,12 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-07,macro,GAPB.MX,COMPRA,363,459.509,166801.78,483.73,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +4.5% en 20 días (apertura)"
 2026-12-07,macro,OMAB.MX,COMPRA,633,263.5032,166797.54,483.71,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +4.4% en 20 días (apertura)"
 2026-12-07,macro,BIMBOA.MX,COMPRA,2162,75.6656,163589.0,474.41,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +5.0% en 20 días (apertura)"
+2026-12-07,noticias_ia,AC.MX,VENTA,253,249.6801,63169.06,183.19,rebalanceo
+2026-12-07,momentum,BIMBOA.MX,VENTA,2194,74.925,164385.45,476.72,rebalanceo
+2026-12-07,momentum,VOLARA.MX,COMPRA,10403,15.7157,163490.43,474.12,Subió +37.4% en 60 días
+2026-12-07,indice,TLEVISACPO.MX,VENTA,3534,7.8521,27749.46,80.47,Salió del IPC: Televisa ya no está en la lista de emisoras
+2026-12-07,indice,CUERVO.MX,VENTA,2012,13.7662,27697.63,80.32,Salió del IPC: Becle (José Cuervo) ya no está en la lista de emisoras
+2026-12-07,indice,VOLARA.MX,COMPRA,1816,15.7157,28539.71,82.77,rebalanceo
+2026-12-07,ml,PE&OLES.MX,COMPRA,355,704.684,250162.81,725.47,Prob. de ganarle al IPC en 5 días: 56%
+2026-12-07,ml,ALPEKA.MX,COMPRA,17519,14.2843,250246.13,725.71,Prob. de ganarle al IPC en 5 días: 56%
+2026-12-07,ml_noticias,PE&OLES.MX,COMPRA,355,704.684,250162.81,725.47,Modelo 55.5% + noticias 0.12 × 3 pts = 55.9%

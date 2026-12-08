@@ -1,6 +1,6 @@
 {
   "nombre": "indice",
-  "efectivo": 17.26450701758222,
+  "efectivo": 26681.089244636863,
   "comision": 0.0029,
   "posiciones": {
     "ALSEA.MX": 455,
@@ -21,8 +21,6 @@
     "Q.MX": 138,
     "GMEXICOB.MX": 138,
     "PE&OLES.MX": 39,
-    "TLEVISACPO.MX": 3534,
-    "CUERVO.MX": 2012,
     "GENTERA.MX": 765,
     "KOFUBL.MX": 120,
     "PINFRA.MX": 85,
@@ -38,9 +36,10 @@
     "BIMBOA.MX": 371,
     "FEMSAUBD.MX": 108,
     "GAPB.MX": 60,
-    "KIMBERA.MX": 718
+    "KIMBERA.MX": 718,
+    "VOLARA.MX": 1816
   },
-  "comisiones_pagadas": 2891.564396180725,
+  "comisiones_pagadas": 3135.1261399257,
   "deslizamiento": 0.001,
   "isr": 0.1,
   "costos": {
@@ -62,8 +61,6 @@
     "Q.MX": 201.58289999999997,
     "GMEXICOB.MX": 200.97113099999996,
     "PE&OLES.MX": 706.021542,
-    "TLEVISACPO.MX": 7.882794,
-    "CUERVO.MX": 13.840019999999999,
     "GENTERA.MX": 36.395241,
     "KOFUBL.MX": 231.689958,
     "PINFRA.MX": 326.98551599999996,
@@ -79,11 +76,12 @@
     "BIMBOA.MX": 75.07709399999999,
     "FEMSAUBD.MX": 256.05039899999997,
     "GAPB.MX": 458.0946329999999,
-    "KIMBERA.MX": 38.240577
+    "KIMBERA.MX": 38.240577,
+    "VOLARA.MX": 15.761275338520715
   },
-  "deslizamiento_pagado": 0.0,
+  "deslizamiento_pagado": 84.01379958819987,
   "impuestos_pagados": 0.0,
-  "anio": null,
-  "ganancia_anio": 0.0,
+  "anio": 2026,
+  "ganancia_anio": -417.61348362710123,
   "impuesto_pendiente": 0.0
 }

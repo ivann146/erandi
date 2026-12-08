@@ -1,15 +1,19 @@
 {
   "nombre": "ml_noticias",
-  "efectivo": 1000000.0,
+  "efectivo": 749111.721903245,
   "comision": 0.0029,
-  "posiciones": {},
-  "comisiones_pagadas": 0.0,
+  "posiciones": {
+    "PE&OLES.MX": 355
+  },
+  "comisiones_pagadas": 725.4721372824706,
   "deslizamiento": 0.001,
   "isr": 0.1,
-  "costos": {},
-  "deslizamiento_pagado": 0.0,
+  "costos": {
+    "PE&OLES.MX": 706.7275439345213
+  },
+  "deslizamiento_pagado": 249.9128930663943,
   "impuestos_pagados": 0.0,
-  "anio": null,
+  "anio": 2026,
   "ganancia_anio": 0.0,
   "impuesto_pendiente": 0.0
 }

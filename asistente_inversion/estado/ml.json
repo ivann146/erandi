@@ -1,15 +1,21 @@
 {
   "nombre": "ml",
-  "efectivo": 1000000.0,
+  "efectivo": 498139.8739566067,
   "comision": 0.0029,
-  "posiciones": {},
-  "comisiones_pagadas": 0.0,
+  "posiciones": {
+    "PE&OLES.MX": 355,
+    "ALPEKA.MX": 17519
+  },
+  "comisiones_pagadas": 1451.1859263394563,
   "deslizamiento": 0.001,
   "isr": 0.1,
-  "costos": {},
-  "deslizamiento_pagado": 0.0,
+  "costos": {
+    "PE&OLES.MX": 706.7275439345213,
+    "ALPEKA.MX": 14.325694842550275
+  },
+  "deslizamiento_pagado": 499.90903108592,
   "impuestos_pagados": 0.0,
-  "anio": null,
+  "anio": 2026,
   "ganancia_anio": 0.0,
   "impuesto_pendiente": 0.0
 }

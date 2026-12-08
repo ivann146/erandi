@@ -1,21 +1,21 @@
 {
   "nombre": "noticias_ia",
-  "efectivo": 498571.5550657532,
+  "efectivo": 561557.4206625882,
   "comision": 0.0029,
   "posiciones": {
     "FUNO11.MX": 6751,
-    "AC.MX": 1002
+    "AC.MX": 749
   },
-  "comisiones_pagadas": 1449.9376710632323,
+  "comisiones_pagadas": 1633.1279330538268,
   "deslizamiento": 0.001,
   "isr": 0.1,
   "costos": {
     "FUNO11.MX": 37.137387,
     "AC.MX": 250.213521
   },
-  "deslizamiento_pagado": 0.0,
+  "deslizamiento_pagado": 63.2322881469745,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": 0.0,
+  "ganancia_anio": -318.1552161649088,
   "impuesto_pendiente": 0.0
 }

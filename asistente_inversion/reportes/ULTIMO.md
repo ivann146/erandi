@@ -1,76 +1,48 @@
-# Reporte del asistente de inversión: 2026-12-04
+# Reporte del asistente de inversión: 2026-12-07
 
 > ⚠️ Simulación con **dinero ficticio** con fines educativos. No es una recomendación de inversión.
 
-Analizador de noticias: `ollama:qwen2.5:3b` · Noticias nuevas analizadas: 238
+Analizador de noticias: `ollama:qwen2.5:3b` · Noticias nuevas analizadas: 24
 
 ## 💼 Carteras
 
 | Cartera | Valor | Rendimiento total | Efectivo | Emisoras |
 |---|---:|---:|---:|---:|
-| IA con noticias (estrategia principal) | $998,550 | -0.14% | $498,572 | 2 |
-| Control: solo precios, sin noticias | $997,109 | -0.29% | $68 | 6 |
-| Control: todas las emisoras por igual (como el IPC) | $997,108 | -0.29% | $17 | 36 |
+| IA con noticias (estrategia principal) | $748,755 | -25.12% | $561,557 | 2 |
+| Control: solo precios, sin noticias | $996,452 | -0.35% | $12 | 6 |
+| Control: todas las emisoras por igual (como el IPC) | $969,062 | -3.09% | $26,681 | 35 |
+| Wall Street + macro (peso, futuros del S&P, VIX) | $990,092 | -0.99% | $43 | 6 |
+| Machine learning (probabilidad de ganarle al IPC) | $998,049 | -0.20% | $498,140 | 2 |
+| Machine learning + noticias (bono de 3 pts y veto) | $999,025 | -0.10% | $749,112 | 1 |
 
-IPC en el mismo periodo: +0.00%
+IPC en el mismo periodo: -0.81%
+
+**Machine learning (probabilidad de ganarle al IPC):** El modelo se reentrenó hoy. Prueba fuera de muestra desde 2026-06-03: AUC 0.50, exactitud 49% (azar ≈ 50%).
+
+**Machine learning + noticias (bono de 3 pts y veto):** Probabilidades del modelo del 2026-12-07 + noticias de hoy (1 emisoras pasan el 55%).
 
 ## 🔁 Operaciones de hoy
 
 | Cartera | Operación | Emisora | Acciones | Precio | Motivo |
 |---|---|---|---:|---:|---|
-| noticias_ia | COMPRA | Fibra Uno | 6,751 | $37.03 | Noticias positivas (puntuación +0.56) |
-| noticias_ia | COMPRA | Arca Continental | 1,002 | $249.49 | Noticias positivas (puntuación +0.67) |
-| momentum | COMPRA | Quálitas | 829 | $201.00 | Subió +32.0% en 60 días |
-| momentum | COMPRA | Alsea | 2,732 | $60.99 | Subió +39.6% en 60 días |
-| momentum | COMPRA | GAP | 364 | $456.77 | Subió +37.5% en 60 días |
-| momentum | COMPRA | Grupo Carso | 847 | $196.71 | Subió +45.5% en 60 días |
-| momentum | COMPRA | Chedraui | 1,394 | $119.56 | Subió +35.7% en 60 días |
-| momentum | COMPRA | Grupo Bimbo | 2,194 | $74.86 | Subió +33.7% en 60 días |
-| indice | COMPRA | Alsea | 455 | $60.99 | rebalanceo |
-| indice | COMPRA | BanBajío | 501 | $55.36 | rebalanceo |
-| indice | COMPRA | América Móvil | 1,144 | $24.27 | rebalanceo |
-| indice | COMPRA | ASUR | 52 | $528.79 | rebalanceo |
-| indice | COMPRA | Regional | 182 | $151.90 | rebalanceo |
-| indice | COMPRA | La Comer | 913 | $30.41 | rebalanceo |
-| indice | COMPRA | Vesta | 396 | $70.07 | rebalanceo |
-| indice | COMPRA | Banorte | 139 | $199.75 | rebalanceo |
-| indice | COMPRA | Grupo Carso | 141 | $196.71 | rebalanceo |
-| indice | COMPRA | Chedraui | 232 | $119.56 | rebalanceo |
-| indice | COMPRA | GCC | 163 | $170.06 | rebalanceo |
-| indice | COMPRA | Gruma | 91 | $304.49 | rebalanceo |
-| indice | COMPRA | Liverpool | 273 | $101.54 | rebalanceo |
-| indice | COMPRA | Orbia | 1,302 | $21.33 | rebalanceo |
-| indice | COMPRA | OMA | 105 | $262.69 | rebalanceo |
-| indice | COMPRA | Quálitas | 138 | $201.00 | rebalanceo |
-| indice | COMPRA | Grupo México | 138 | $200.39 | rebalanceo |
-| indice | COMPRA | Peñoles | 39 | $703.98 | rebalanceo |
-| indice | COMPRA | Televisa | 3,534 | $7.86 | rebalanceo |
-| indice | COMPRA | Becle (José Cuervo) | 2,012 | $13.80 | rebalanceo |
-| indice | COMPRA | Gentera | 765 | $36.29 | rebalanceo |
-| indice | COMPRA | Coca-Cola FEMSA | 120 | $231.02 | rebalanceo |
-| indice | COMPRA | Pinfra | 85 | $326.04 | rebalanceo |
-| indice | COMPRA | Cemex | 1,351 | $20.56 | rebalanceo |
-| indice | COMPRA | Grupo BMV | 723 | $38.38 | rebalanceo |
-| indice | COMPRA | Megacable | 472 | $58.74 | rebalanceo |
-| indice | COMPRA | Genomma Lab | 1,942 | $14.30 | rebalanceo |
-| indice | COMPRA | Alpek | 1,941 | $14.31 | rebalanceo |
-| indice | COMPRA | Inbursa | 600 | $46.23 | rebalanceo |
-| indice | COMPRA | Fibra Uno | 750 | $37.03 | rebalanceo |
-| indice | COMPRA | Walmart de México | 519 | $53.42 | rebalanceo |
-| indice | COMPRA | Arca Continental | 111 | $249.49 | rebalanceo |
-| indice | COMPRA | Grupo Bimbo | 371 | $74.86 | rebalanceo |
-| indice | COMPRA | FEMSA | 108 | $255.31 | rebalanceo |
-| indice | COMPRA | GAP | 60 | $456.77 | rebalanceo |
-| indice | COMPRA | Kimberly-Clark de México | 718 | $38.13 | rebalanceo |
+| noticias_ia | VENTA | Arca Continental | 253 | $249.68 | rebalanceo |
+| momentum | VENTA | Grupo Bimbo | 2,194 | $74.92 | rebalanceo |
+| momentum | COMPRA | Volaris | 10,403 | $15.72 | Subió +37.4% en 60 días |
+| indice | VENTA | Televisa | 3,534 | $7.85 | Salió del IPC: Televisa ya no está en la lista de emisoras |
+| indice | VENTA | Becle (José Cuervo) | 2,012 | $13.77 | Salió del IPC: Becle (José Cuervo) ya no está en la lista de emisoras |
+| indice | COMPRA | Volaris | 1,816 | $15.72 | rebalanceo |
+| ml | COMPRA | Peñoles | 355 | $704.68 | Prob. de ganarle al IPC en 5 días: 56% |
+| ml | COMPRA | Alpek | 17,519 | $14.28 | Prob. de ganarle al IPC en 5 días: 56% |
+| ml_noticias | COMPRA | Peñoles | 355 | $704.68 | Modelo 55.5% + noticias 0.12 × 3 pts = 55.9% |
 
 ## 🧠 Cartera de la IA y sus razones
 
-### Fibra Uno (FUNO11.MX): 6,751 acciones · puntuación +0.56
+### Fibra Uno (FUNO11.MX): 6,751 acciones · puntuación +0.11
 - **[+1]** De 700,000 a 12.9 millones de m²: la expansión de FUNO *(Centro Urbano)*: Expansión significativa de su área de operaciones
 - **[-1]** “Mi hermana también me funó”: Gary Medel destapa duro quiebre familiar tras la muerte de su madre en Vértigo *(ADN Radio)*: La noticia trata sobre un tema familiar y no tiene directa relación con Fibra Uno o su negocio
 - **[+0]** Fiebre por IA y última milla aceleran nueva expansión industrial *(El Financiero)*: La noticia es generalizada y no se centra específicamente en Fibra Uno.
 
-### Arca Continental (AC.MX): 1,002 acciones · puntuación +0.67
+### Arca Continental (AC.MX): 749 acciones · puntuación +0.35
 - **[+1]** Arca Continental invierte 1,200 millones en Durango *(YODeportivo)*: Inversión significativa en una nueva región puede impulsar la expansión de la empresa
 - **[+1]** Arca Continental invierte mil 200 mdp y amplía su planta Guadiana en Durango *(El Sol de México)*: Inversión significativa y expansión de planta podrían impulsar las expectativas de crecimiento de la empresa
 - **[+1]** Arca Continental mete mil 200 mdp a Durango con ampliación de su planta Guadiana *(Radio Fórmula)*: Expansión de la planta beneficiará la producción y aumentará la rentabilidad
@@ -79,41 +51,43 @@ IPC en el mismo periodo: +0.00%
 
 | Emisora | Puntuación | Noticia más importante |
 |---|---:|---|
-| Arca Continental | +0.67 | Arca Continental invierte 1,200 millones en Durango |
-| Fibra Uno | +0.56 | De 700,000 a 12.9 millones de m²: la expansión de FUNO |
-| Gruma | +0.44 | GRUMA CONTINÚA REPORTANDO RESULTADOS POSITIVOS EN EL 2T25 |
-| Cemex | +0.33 | CDP reconoce a Cemex con su máxima calificación por transparencia y desempeño climático |
-| Walmart de México | +0.29 | Walmart abre 42 nuevas tiendas en tres meses: Bodega Aurrera concentra la expansión de la  |
-| ASUR | +0.29 | ASUR propone inversiones por US$1.300 millones para modernizar seis aeropuertos en Colombi |
-| Peñoles | +0.17 | Atlas Renewable Energy construirá una central solar en Coahuila bajo el esquema mixto de C |
-| Grupo Bimbo | +0.11 | Bimbo recibe reconocimiento como Empresa Excepcional 2026 en México |
-| Grupo México | +0.02 | Grupo México invertirá 6,000 millones en Asarco para consolidar operaciones cupríferas en  |
-| Grupo BMV | -0.05 | Grupo México lidera montos en la BMV tras fuertes operaciones en paquete |
-| GAP | -0.07 | Consolida Guadalajara expansión internacional y alcanza 73 destinos en 2026 |
-| Orbia | -0.07 | MatHolding comprará el 70% de Netafim a Orbia por 1.200 millones de dólares |
-| Chedraui | -0.09 | Recibe Pepe Chedraui doble reconocimiento del INAFED tras subir 10 pun |
-| Alsea | -0.17 | Últimos días de la campaña de recaudación 2026 del Movimiento Va por Mi Cuenta - Edomex Al |
-| BanBajío | -0.17 | Tipo de cambio en Tijuana |
-| Regional | -0.17 | Segunda vuelta regional en Moquegua: perfil y hoja de vida de los candidatos Abraham Cárde |
-| Banorte | -0.17 | Calendario de 2027 de la LMB Banorte para los Leones de Yucatán |
-| Liverpool | -0.17 | Última Venta Nocturna Liverpool 2026: fechas, horarios y qué esperar para Navidad |
-| OMA | -0.17 | Inaugura Estado nueva conexión aérea Monterrey-Vancouver de Air Canada |
-| Quálitas | -0.17 | Quálitas invirtió US$25 millones en Colombia en 2026 |
-| Becle (José Cuervo) | -0.17 | Jalisco impulsa competitividad de MIPYMES con estrategia de vinculación, capacitación y cr |
-| Genomma Lab | -0.17 | La BMV perdió 0.14% en la semana; Genomma Lab y Banorte registraron las mayores caídas |
-| Kimberly-Clark de México | -0.17 | ¡SE ADELANTÓ SANTA CLAUS! Estas empresas de la BMV pagan dividendos en diciembre |
-| Inbursa | -0.26 | ISSEMYM alerta sobre posibles fraudes en la contratación de seguros vía nómina |
-| Megacable | -0.27 | Promociones Netflix: Planes desde $139 en Diciembre 2026 |
-| Grupo Carso | -0.31 | Proyecto de Grupo Carso provocaría pérdida de patrimonio y desplazaría vida cotidiana |
-| FEMSA | -0.35 | De Mercado Pago a FEMSA: agregadores de pago serían los grandes beneficiados con Ley de Ec |
-| Coca-Cola FEMSA | -0.41 | Puebla recibe la Caravana Coca-Cola Zero ante una asistencia superior al medio millón de p |
-| Gentera | -0.84 | Presidente de Tim Hortons México es detenido en Monterrey: ¿Por qué se le acusa de un frau |
-| La Comer | -0.95 | Supermercados en México : tres retos que enfrentarán las tiendas en 2027 |
-| América Móvil | -1.15 | CFE despliega red comercial para competir en telefonía móvil con Telcel y Televisa |
-| Alpek | -1.17 | Alpek Polyester UK sube precios un 50 % ante aranceles |
-| Televisa | -1.21 | Traición a Televisa: colaboradora olvida a Hoy y aparece de sorpresa en la competencia |
+| Arca Continental | +0.35 | Arca Continental invierte 1,200 millones en Durango |
+| Volaris | +0.12 | Inaugura Volaris ruta entre Guadalajara y Guatemala |
+| Peñoles | +0.12 | Contrato histórico: Peñoles y Atlas garantizan energía solar por dos décadas en Coahuila - |
+| Fibra Uno | +0.11 | De 700,000 a 12.9 millones de m²: la expansión de FUNO |
+| Walmart de México | +0.10 | Data / Walmart de México, la empresa más valiosa de la Bolsa Mexicana |
+| FEMSA | -0.16 | Fundación FEMSA impulsa más de 150 parques para que jueguen niñas y niños de América Latin |
+| GAP | -0.16 | IT-ANÁLISIS: GAP cerrará 2026 con 73 rutas activas en el Aeropuerto de Guadalajara |
+| Grupo BMV | -0.17 | Grupo México lidera montos en la BMV tras fuertes operaciones en paquete |
+| Cemex | -0.18 | Concreto de menor huella de carbono: Cemex supera los 4 millones de metros cúbicos suminis |
+| Grupo Bimbo | -0.21 | Bimbo recibe reconocimiento como Empresa Excepcional 2026 en México |
+| Inbursa | -0.21 | Se ganó el respeto de Ricardo Salinas Pliego y llegó a la dirección del Banco Azteca, pero |
+| CUERVO.MX | -0.24 | Jalisco impulsa competitividad de MIPYMES con estrategia de vinculación, capacitación y cr |
+| Banorte | -0.24 | Calendario de 2027 de la LMB Banorte para los Leones de Yucatán |
+| Kimberly-Clark de México | -0.24 | ¡SE ADELANTÓ SANTA CLAUS! Estas empresas de la BMV pagan dividendos en diciembre |
+| GCC | -0.24 | De Chihuahua al mundo: empresas locales que convirtieron industria, tecnología y talento e |
+| Alsea | -0.24 | Últimos días de la campaña de recaudación 2026 del Movimiento Va por Mi Cuenta - Edomex Al |
+| Orbia | -0.25 | MatHolding firma un acuerdo con Orbia para adquirir Netafim |
+| Megacable | -0.30 | Promociones Netflix: Planes desde $139 en Diciembre 2026 |
+| Regional | -0.31 | Robo a cliente afuera de banco causa movilización policiaca en San Pedro |
+| BanBajío | -0.31 | Asaltan a cuentahabiente al salir de BanBajío en Celaya; ladrones escapan en motocicleta - |
+| ASUR | -0.32 | La BMV y BIVA ligaron tres sesiones a la baja este lunes |
+| Chedraui | -0.35 | El despojo en el proyecto Chedraui-Slim |
+| Gentera | -0.41 | Presidente de Tim Hortons México es detenido en Monterrey: ¿Por qué se le acusa de un frau |
+| Gruma | -0.45 | La BMV y BIVA ligaron tres sesiones a la baja este lunes |
+| Genomma Lab | -0.46 | Genomma Lab pierde más de 1,100 mdp en valor de mercado en dos días tras presentar sus pre |
+| Coca-Cola FEMSA | -0.49 | Puebla recibe la Caravana Coca-Cola Zero ante una asistencia superior al medio millón de p |
+| Grupo Carso | -0.51 | Slim, ¿al rescate de Petróleos Mexicanos, escribe Salvador García Soto |
+| Liverpool | -0.54 | Mientras Sears lanza chamarras para invierno 2026 desde 249 pesos, Liverpool ofrece chamar |
+| Grupo México | -0.69 | La SCJN resuelve cobrar doble IVA a maquiladoras por la importación de mercancías |
+| América Móvil | -0.79 | Claro: Indecopi abre segunda fase para evaluar compra de Wow ante riesgos para la competen |
+| OMA | -0.87 | Alertan por prácticas de OMA que ponen en riesgo la modernización del Aeropuerto de Monter |
+| Quálitas | -0.88 | Descartan comprar colchón de salvamento |
+| La Comer | -1.17 | El salario mínimo sube en 2027, pero el consumo en supermercados no crece |
+| Alpek | -1.24 | Alpek Polyester UK sube precios un 50 % ante aranceles |
+| TLEVISACPO.MX | -1.29 | Traición a Televisa: colaboradora olvida a Hoy y aparece de sorpresa en la competencia |
 
-**Ánimo general del mercado:** -0.34
-- **[+1]** Bolsa Mexicana de Valores sube con avances de Orbia y Grupo Carso: La noticia menciona avances de dos empresas importantes, lo que podría reflejarse en un entorno favorable para la Bolsa Mexicana de Valores.
-- **[-1]** Bank of America va contra pronósticos del mercado: ‘Apuesta’ a que tasa de Banxico subirá hasta 6.75%: La noticia sugiere una apuesta de Bank of America en contra de la tendencia del mercado, lo que podría ser negativa para la Bolsa Mexicana de Valores en general.
-- **[-1]** Jonathan Heath se despide de Banxico tras siete años de debates y votos disidentes: Jonathan Heath, quien ha sido CEO de Banxico durante siete años, se despide tras enfrentar debates y votos disidentes, lo que puede indicar tensiones internas en la empresa.
+**Ánimo general del mercado:** -0.48
+- **[-1]** Precio del dólar hoy 7 de diciembre de 2026: peso mexicano cae a su peor nivel en casi 20 meses: El debilitamiento del peso mexicano afecta negativamente la economía y las inversiones, lo que podría reducir las utilidades de las empresas y disminuir la confianza de los inversores en general.
+- **[+1]** Data / Walmart de México, la empresa más valiosa de la Bolsa Mexicana: La noticia de que Walmart de México es ahora considerada la empresa más valiosa de la Bolsa Mexicana podría generar un crecimiento de ventas o utilidades, lo que podría ser positivo para la bolsa en general.
+- **[-1]** Mercados atentos a la decisión de la Fed, ¿subirán las tasas de interés?: La noticia es sobre la decisión de la Fed y no especifica cómo afectará directamente a las acciones de la Bolsa Mexicana de Valores
