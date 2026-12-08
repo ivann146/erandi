@@ -1,0 +1,15 @@
+{
+  "nombre": "ml",
+  "efectivo": 1000000.0,
+  "comision": 0.0029,
+  "posiciones": {},
+  "comisiones_pagadas": 0.0,
+  "deslizamiento": 0.001,
+  "isr": 0.1,
+  "costos": {},
+  "deslizamiento_pagado": 0.0,
+  "impuestos_pagados": 0.0,
+  "anio": null,
+  "ganancia_anio": 0.0,
+  "impuesto_pendiente": 0.0
+}

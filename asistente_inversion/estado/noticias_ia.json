@@ -6,5 +6,16 @@
     "FUNO11.MX": 6751,
     "AC.MX": 1002
   },
-  "comisiones_pagadas": 1449.9376710632323
+  "comisiones_pagadas": 1449.9376710632323,
+  "deslizamiento": 0.001,
+  "isr": 0.1,
+  "costos": {
+    "FUNO11.MX": 37.137387,
+    "AC.MX": 250.213521
+  },
+  "deslizamiento_pagado": 0.0,
+  "impuestos_pagados": 0.0,
+  "anio": 2026,
+  "ganancia_anio": 0.0,
+  "impuesto_pendiente": 0.0
 }

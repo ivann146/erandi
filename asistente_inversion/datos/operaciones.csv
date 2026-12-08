@@ -43,3 +43,9 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-04,indice,FEMSAUBD.MX,COMPRA,108,255.31,27573.48,79.96,rebalanceo
 2026-12-04,indice,GAPB.MX,COMPRA,60,456.77,27406.2,79.48,rebalanceo
 2026-12-04,indice,KIMBERA.MX,COMPRA,718,38.13,27377.34,79.39,rebalanceo
+2026-12-07,macro,AMXB.MX,COMPRA,6833,24.4144,166823.52,483.79,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +3.7% en 20 días (apertura)"
+2026-12-07,macro,ASURB.MX,COMPRA,313,531.9614,166503.93,482.86,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +8.3% en 20 días (apertura)"
+2026-12-07,macro,GRUMAB.MX,COMPRA,542,307.287,166549.55,482.99,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +18.3% en 20 días (apertura)"
+2026-12-07,macro,GAPB.MX,COMPRA,363,459.509,166801.78,483.73,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +4.5% en 20 días (apertura)"
+2026-12-07,macro,OMAB.MX,COMPRA,633,263.5032,166797.54,483.71,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +4.4% en 20 días (apertura)"
+2026-12-07,macro,BIMBOA.MX,COMPRA,2162,75.6656,163589.0,474.41,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +5.0% en 20 días (apertura)"

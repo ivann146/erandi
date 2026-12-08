@@ -10,5 +10,20 @@
     "CHDRAUIB.MX": 1394,
     "BIMBOA.MX": 2194
   },
-  "comisiones_pagadas": 2891.418361206054
+  "comisiones_pagadas": 2891.418361206054,
+  "deslizamiento": 0.001,
+  "isr": 0.1,
+  "costos": {
+    "Q.MX": 201.58289999999997,
+    "ALSEA.MX": 61.166870999999986,
+    "GAPB.MX": 458.09463299999993,
+    "GCARSOA1.MX": 197.28045899999998,
+    "CHDRAUIB.MX": 119.90672400000001,
+    "BIMBOA.MX": 75.07709399999999
+  },
+  "deslizamiento_pagado": 0.0,
+  "impuestos_pagados": 0.0,
+  "anio": null,
+  "ganancia_anio": 0.0,
+  "impuesto_pendiente": 0.0
 }
