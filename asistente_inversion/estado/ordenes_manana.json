@@ -1,0 +1,30 @@
+{
+  "fecha": "2026-12-08",
+  "carteras": {
+    "noticias_ia": {
+      "objetivo": {
+        "FUNO11.MX": 0.25,
+        "AC.MX": 0.25
+      },
+      "motivos": {}
+    },
+    "macro": {
+      "objetivo": {
+        "GRUMAB.MX": 0.16666666666666666,
+        "BIMBOA.MX": 0.16666666666666666,
+        "ASURB.MX": 0.16666666666666666,
+        "ALPEKA.MX": 0.16666666666666666,
+        "AMXB.MX": 0.16666666666666666,
+        "OMAB.MX": 0.16666666666666666
+      },
+      "motivos": {
+        "GRUMAB.MX": "Macro (exportadoras, se invierte 100%): le ganó al IPC +14.8% en 20 días",
+        "BIMBOA.MX": "Macro (exportadoras, se invierte 100%): le ganó al IPC +9.2% en 20 días",
+        "ASURB.MX": "Macro (exportadoras, se invierte 100%): le ganó al IPC +6.9% en 20 días",
+        "ALPEKA.MX": "Macro (exportadoras, se invierte 100%): le ganó al IPC +5.8% en 20 días",
+        "AMXB.MX": "Macro (exportadoras, se invierte 100%): le ganó al IPC +4.2% en 20 días",
+        "OMAB.MX": "Macro (exportadoras, se invierte 100%): le ganó al IPC +4.0% en 20 días"
+      }
+    }
+  }
+}
