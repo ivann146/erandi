@@ -58,3 +58,6 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-07,ml,PE&OLES.MX,COMPRA,355,704.684,250162.81,725.47,Prob. de ganarle al IPC en 5 días: 56%
 2026-12-07,ml,ALPEKA.MX,COMPRA,17519,14.2843,250246.13,725.71,Prob. de ganarle al IPC en 5 días: 56%
 2026-12-07,ml_noticias,PE&OLES.MX,COMPRA,355,704.684,250162.81,725.47,Modelo 55.5% + noticias 0.12 × 3 pts = 55.9%
+2026-12-08,noticias_ia,AC.MX,COMPRA,247,250.25,61811.75,179.25,rebalanceo
+2026-12-08,macro,GAPB.MX,VENTA,363,455.2043,165239.18,479.19,rebalanceo
+2026-12-08,macro,ALPEKA.MX,COMPRA,11878,13.8338,164318.11,476.52,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +5.8% en 20 días (apertura)"

@@ -1,29 +1,29 @@
 {
   "nombre": "macro",
-  "efectivo": 43.19035911955871,
+  "efectivo": 8.540643108135555,
   "comision": 0.0029,
   "posiciones": {
     "AMXB.MX": 6833,
     "ASURB.MX": 313,
     "GRUMAB.MX": 542,
-    "GAPB.MX": 363,
     "OMAB.MX": 633,
-    "BIMBOA.MX": 2162
+    "BIMBOA.MX": 2162,
+    "ALPEKA.MX": 11878
   },
-  "comisiones_pagadas": 2891.4894286155677,
+  "comisiones_pagadas": 3847.205561146157,
   "deslizamiento": 0.001,
   "isr": 0.1,
   "costos": {
     "AMXB.MX": 24.485191118266293,
     "ASURB.MX": 533.5041107941955,
     "GRUMAB.MX": 308.1781232712067,
-    "GAPB.MX": 460.84161399032587,
     "OMAB.MX": 264.2673895922607,
-    "BIMBOA.MX": 75.88501653459777
+    "BIMBOA.MX": 75.88501653459777,
+    "ALPEKA.MX": 13.873937771633148
   },
-  "deslizamiento_pagado": 996.0692509611982,
+  "deslizamiento_pagado": 1325.6277886656462,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": 0.0,
+  "ganancia_anio": -2525.5227430411906,
   "impuesto_pendiente": 0.0
 }
