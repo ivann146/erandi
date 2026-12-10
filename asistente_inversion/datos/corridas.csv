@@ -6,3 +6,4 @@ inicio_utc,fin_utc,modo,estado,analizador,noticias_nuevas,errores_noticias,fecha
 2026-12-09T01:27:22+00:00,2026-12-09T01:30:57+00:00,hora,ok,ollama:qwen2.5:3b,28,0,,3,Precios de las 13:45; 0 noticias urgentes.
 2026-12-09T07:46:16+00:00,2026-12-09T07:58:57+00:00,cierre,ok,ollama:qwen2.5:3b,50,2,2026-12-08,2,
 2026-12-10T04:09:16+00:00,2026-12-10T04:28:17+00:00,manana,ok,ollama:qwen2.5:3b,139,3,,,Órdenes para la apertura. Dólar +7.2% en 20 días → exportadoras (peso débil) · futuros S&P en la noche -0.6% · VIX 21 · se invierte 100%
+2026-12-10T05:55:50+00:00,2026-12-10T05:58:29+00:00,hora,ok,ollama:qwen2.5:3b,12,2,,2,Precios de las 13:45; 0 noticias urgentes.

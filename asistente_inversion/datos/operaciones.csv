@@ -63,3 +63,5 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-08,macro,ALPEKA.MX,COMPRA,11878,13.8338,164318.11,476.52,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +5.8% en 20 días (apertura)"
 2026-12-08,momentum,Q.MX,VENTA,829,198.781,164789.46,477.89,rebalanceo
 2026-12-08,momentum,BIMBOA.MX,COMPRA,2179,74.4844,162301.54,470.67,Subió +33.4% en 60 días
+2026-12-09,macro,OMAB.MX,VENTA,633,253.746,160621.22,465.8,rebalanceo
+2026-12-09,macro,VESTA.MX,COMPRA,2303,69.3293,159665.29,463.03,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC -0.3% en 20 días (apertura)"
