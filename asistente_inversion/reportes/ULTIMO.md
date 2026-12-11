@@ -1,21 +1,21 @@
-# Reporte del asistente de inversión: 2026-12-09
+# Reporte del asistente de inversión: 2026-12-10
 
 > ⚠️ Simulación con **dinero ficticio** con fines educativos. No es una recomendación de inversión.
 
-Analizador de noticias: `ollama:qwen2.5:3b` · Noticias nuevas analizadas: 23
+Analizador de noticias: `ollama:qwen2.5:3b` · Noticias nuevas analizadas: 34
 
 ## 💼 Carteras
 
 | Cartera | Valor | Rendimiento total | Efectivo | Emisoras |
 |---|---:|---:|---:|---:|
-| IA con noticias (estrategia principal) | $995,623 | -0.44% | $249,673 | 3 |
-| Control: solo precios, sin noticias | $972,181 | -2.78% | $256 | 6 |
-| Control: todas las emisoras por igual (como el IPC) | $987,436 | -1.26% | $26,681 | 35 |
-| Wall Street + macro (peso, futuros del S&P, VIX) | $982,742 | -1.73% | $36 | 6 |
-| Machine learning (probabilidad de ganarle al IPC) | $989,768 | -1.02% | $498,140 | 2 |
-| Machine learning + noticias (bono de 3 pts y veto) | $1,002,656 | +0.27% | $749,112 | 1 |
+| IA con noticias (estrategia principal) | $974,565 | -2.54% | $249,673 | 3 |
+| Control: solo precios, sin noticias | $953,905 | -4.61% | $256 | 6 |
+| Control: todas las emisoras por igual (como el IPC) | $967,059 | -3.29% | $26,681 | 35 |
+| Wall Street + macro (peso, futuros del S&P, VIX) | $963,267 | -3.67% | $36 | 6 |
+| Machine learning (probabilidad de ganarle al IPC) | $980,616 | -1.94% | $498,140 | 2 |
+| Machine learning + noticias (bono de 3 pts y veto) | $997,008 | -0.30% | $749,112 | 1 |
 
-IPC en el mismo periodo: -0.69%
+IPC en el mismo periodo: -2.87%
 
 **Machine learning (probabilidad de ganarle al IPC):** El modelo decide cada 5 días hábiles (última vez: 2026-12-07).
 
@@ -23,70 +23,67 @@ IPC en el mismo periodo: -0.69%
 
 ## 🔁 Operaciones de hoy
 
-| Cartera | Operación | Emisora | Acciones | Precio | Motivo |
-|---|---|---|---:|---:|---|
-| noticias_ia | COMPRA | Pinfra | 771 | $323.18 | Noticias positivas (puntuación +0.63) |
-| momentum | VENTA | Grupo Bimbo | 2,179 | $73.43 | rebalanceo |
-| momentum | COMPRA | Gruma | 516 | $310.78 | Subió +33.8% en 60 días |
+Sin operaciones.
 
 ## 🧠 Cartera de la IA y sus razones
 
-### Fibra Uno (FUNO11.MX): 6,751 acciones · puntuación +0.36
+### Fibra Uno (FUNO11.MX): 6,751 acciones · puntuación +0.29
 - **[+1]** Walmart pidió 50 tiendas y FUNO dijo que no, ahora invertirá en ampliar tres plazas comerciales *(obras.expansion.mx)*: Inversión en ampliación de tiendas comerciales podría beneficiar a FUNO
 - **[+1]** De 700,000 a 12.9 millones de m²: la expansión de FUNO *(Centro Urbano)*: Expansión significativa de su área de operaciones
 - **[-1]** “Mi hermana también me funó”: Gary Medel destapa duro quiebre familiar tras la muerte de su madre en Vértigo *(ADN Radio)*: La noticia trata sobre un tema familiar y no tiene directa relación con Fibra Uno o su negocio
 
-### Arca Continental (AC.MX): 996 acciones · puntuación +0.19
+### Arca Continental (AC.MX): 996 acciones · puntuación +0.07
 - **[+1]** Empresarios y líderes destacan resultados de Javier Díaz *(El Heraldo de Saltillo)*: La noticia destaca los resultados de Javier Díaz, lo que podría impulsar la confianza de inversores en la empresa, especialmente si se trata de un crecimiento de ventas o utilidades significativo.
 - **[+1]** Arca Continental Lindley impulsa la economía circular con un segundo Acuerdo de Producción Limpia *(Business Empresarial)*: Impulsa la economía circular, lo que podría ser positivo para la reputación y las ventas de Arca Continental Lindley.
 - **[+1]** Arca Continental invierte 1,200 millones en Durango *(YODeportivo)*: Inversión significativa en una nueva región puede impulsar la expansión de la empresa
 
-### Pinfra (PINFRA.MX): 771 acciones · puntuación +0.63
+### Pinfra (PINFRA.MX): 771 acciones · puntuación -0.20
 - **[+1]** EVENTO RELEVANTE *(Evento relevante (BIVA))*: El anuncio de un dividendo es positivo para las acciones de Pinfra, ya que aumenta la rentabilidad para los accionistas.
-- **[+0]** De Germán Larrea a Enrique Beltranena: los 25 mejores CEO de México en 2026 *(EL CEO)*: La noticia no afecta directamente a Pinfra y es sobre una lista de CEOs, no sobre la empresa específica.
+- **[-1]** Bolsas mexicanas registran su peor caída en nueve meses *(El Economista)*: La noticia no se centra específicamente en Pinfra, sino en el mercado mexicano en general.
+- **[-1]** Norma Layón renuncia a Carreteras de Cuota - EnLineaNoticias *(Howl.Link)*: La noticia trata de una empresa diferente (Carreteras de Cuota) y no menciona directamente a Pinfra.
 
 ## 📰 Termómetro de noticias por emisora
 
 | Emisora | Puntuación | Noticia más importante |
 |---|---:|---|
-| Pinfra | +0.63 | EVENTO RELEVANTE |
-| Cemex | +0.39 | Cemex lanza tres nuevos productos para recubrimientos y adhesivos en México |
-| Fibra Uno | +0.36 | Walmart pidió 50 tiendas y FUNO dijo que no, ahora invertirá en ampliar tres plazas comerc |
-| Alsea | +0.29 | Starbucks y Domino’s serán clave para el crecimiento de Alsea en 2027 |
-| Arca Continental | +0.19 | Empresarios y líderes destacan resultados de Javier Díaz |
-| Peñoles | +0.10 | Atlas proyecta hasta 3 GW en México y combina PPA privados con nuevos esquemas mixtos |
-| Volaris | +0.01 | Volaris compra Win Systems: Constellation abre puerta al juego |
-| FEMSA | -0.05 | Alcanza OXXO 25 mil tiendas en México y reorienta su estrategia hacia alimentos y servicio |
-| Grupo Bimbo | -0.07 | Grupo Bimbo triplica sus ventas internacionales en 18 años y pasa de operar en 18 países a |
-| Walmart de México | -0.07 | Walmart apuesta por sus marcas propias para competir por precio y ahora su estrategia impu |
-| Orbia | -0.13 | MatHolding firma un acuerdo con Orbia para adquirir Netafim, líder mundial en riego de pre |
-| CUERVO.MX | -0.21 | Jalisco impulsa competitividad de MIPYMES con estrategia de vinculación, capacitación y cr |
-| Kimberly-Clark de México | -0.21 | ¡SE ADELANTÓ SANTA CLAUS! Estas empresas de la BMV pagan dividendos en diciembre |
-| GCC | -0.21 | De Chihuahua al mundo: empresas locales que convirtieron industria, tecnología y talento e |
-| ASUR | -0.27 | Giro en QRoo al acercarse el turismo a cifra de su mejor época |
-| Inbursa | -0.27 | Se ganó el respeto de Ricardo Salinas Pliego y llegó a la dirección del Banco Azteca, pero |
-| Regional | -0.27 | Robo a cliente afuera de banco causa movilización policiaca en San Pedro |
-| BanBajío | -0.28 | Asaltan a cuentahabiente tras retirar dinero de BanBajío en Celaya; ladrones huyen en moto |
-| Coca-Cola FEMSA | -0.32 | Puebla recibe la Caravana Coca-Cola Zero ante una asistencia superior al medio millón de p |
-| La Comer | -0.33 | Apertura de Fresko Valle Imperial |
-| Gruma | -0.34 | La BMV y BIVA ligaron tres sesiones a la baja este lunes |
-| Grupo BMV | -0.35 | CNBV avala desliste de Crédito Real; se suma a empresas que abandonan la BMV |
-| Genomma Lab | -0.36 | Genomma Lab pierde más de 1,100 mdp en valor de mercado en dos días tras presentar sus pre |
-| Megacable | -0.40 | ¿Adiós a las antenas? La televisión satelital pierde terreno en el Valle de México |
-| Quálitas | -0.42 | Descartan comprar colchón de salvamento |
-| Chedraui | -0.42 | Encabeza Pepe Chedraui posada de Tu Crédito Imparable |
-| Liverpool | -0.43 | Mientras Sears lanza chamarras para invierno 2026 desde 249 pesos, Liverpool ofrece chamar |
-| GAP | -0.43 | IT-ANÁLISIS: GAP cerrará 2026 con 73 rutas activas en el Aeropuerto de Guadalajara |
-| Banorte | -0.48 | El Estadio Banorte amplía su crédito en 500 millones de pesos para concluir remodelaciones |
-| OMA | -0.52 | OMA va por expansión en Monterrey; fortalecerá infraestructura de carga aérea |
-| Gentera | -0.53 | BMV liga cuatro sesiones de pérdidas y acumula retroceso de 1.64 por ciento |
-| Grupo Carso | -0.55 | Slim, ¿al rescate de Petróleos Mexicanos? |
-| América Móvil | -0.62 | Bait entra al negocio más rentable de Telcel: los usuarios de celulares premium se cambian |
-| Alpek | -0.75 | Esta acción de BMV ha brillado en 2026: +68% desde que la IA detectó, ¿la tienes? |
-| Grupo México | -0.82 | La catástrofe ambiental del río Sonora, 12 años después: “Agua Prieta se ha convertido en  |
-| TLEVISACPO.MX | -1.26 | Traición a Televisa: colaboradora olvida a Hoy y aparece de sorpresa en la competencia |
+| Fibra Uno | +0.29 | Walmart pidió 50 tiendas y FUNO dijo que no, ahora invertirá en ampliar tres plazas comerc |
+| Cemex | +0.17 | Cemex lanza tres nuevos productos para recubrimientos y adhesivos en México |
+| Alsea | +0.16 | Starbucks y Domino’s serán clave para el crecimiento de Alsea en 2027 |
+| Arca Continental | +0.07 | Empresarios y líderes destacan resultados de Javier Díaz |
+| Grupo Carso | +0.07 | Carlos Slim cierra compra de Fieldwood México y fortalece su negocio petrolero |
+| Volaris | +0.05 | Volaris sube de calificación en HSBC por costes de combustible y crecimiento internacional |
+| Peñoles | -0.03 | Atlas proyecta hasta 3 GW en México y combina PPA privados con nuevos esquemas mixtos |
+| FEMSA | -0.04 | Femsa alcanza 25 mil tiendas OXXO en México con nueva inauguración |
+| Orbia | -0.15 | MatHolding firma un acuerdo con Orbia para adquirir Netafim, líder mundial en riego de pre |
+| Grupo Bimbo | -0.19 | Grupo Bimbo triplica sus ventas internacionales en 18 años y pasa de operar en 18 países a |
+| Pinfra | -0.20 | EVENTO RELEVANTE |
+| Walmart de México | -0.24 | Walmart apuesta por sus marcas propias para competir por precio y ahora su estrategia impu |
+| Gruma | -0.26 | Empresarios del CMN respaldan inversiones en México tras reunión con Sheinbaum |
+| GCC | -0.28 | De Chihuahua al mundo: empresas locales que convirtieron industria, tecnología y talento e |
+| CUERVO.MX | -0.28 | Jalisco impulsa competitividad de MIPYMES con estrategia de vinculación, capacitación y cr |
+| Chedraui | -0.31 | Inaugura Pepe Chedraui en el Deportivo La Piedad el primero de cinco gimnasios “Gymparable |
+| BanBajío | -0.33 | Asaltan a cuentahabiente tras retirar dinero de BanBajío en Celaya; ladrones huyen en moto |
+| GAP | -0.37 | GAP concentra 31.4% del mercado aeroportuario de México |
+| Quálitas | -0.37 | Descartan comprar colchón de salvamento |
+| Genomma Lab | -0.40 | Genomma Lab pierde más de 1,100 mdp en valor de mercado en dos días tras presentar sus pre |
+| Liverpool | -0.42 | Mientras Sears lanza chamarras para invierno 2026 desde 249 pesos, Liverpool ofrece chamar |
+| Megacable | -0.42 | ¿Adiós a las antenas? La televisión satelital pierde terreno en el Valle de México |
+| Regional | -0.46 | Turismo hacia Machu Picchu afectado por lluvias: restringen accesos a Humantay y Salkantay |
+| ASUR | -0.48 | Giro en QRoo al acercarse el turismo a cifra de su mejor época |
+| La Comer | -0.52 | Apertura de Fresko Valle Imperial |
+| Coca-Cola FEMSA | -0.53 | Coca Cola quedó bajo el toldo fiscal |
+| Inbursa | -0.54 | Señalan posible vínculo de Carlos Slim con cambios del Senado a la reforma de aseguradoras |
+| OMA | -0.57 | OMA va por expansión en Monterrey; fortalecerá infraestructura de carga aérea |
+| Grupo BMV | -0.58 | BMV confirma oferta de acciones de Monex a inicios de 2027 |
+| Gentera | -0.60 | BMV liga cuatro sesiones de pérdidas y acumula retroceso de 1.64 por ciento |
+| Kimberly-Clark de México | -0.60 | Esta es la única acción del IPC BMV que sube hoy: hay quienes ganan +41% con ella |
+| Banorte | -0.71 | ¡Dos chilenas, un mismo estadio! La pesadilla de Chivas en el Banorte |
+| Alpek | -0.72 | Acciones de Aeroméxico 'vuelan con turbulencia’: caen más de 15% a un año de su regreso al |
+| Grupo México | -0.83 | La catástrofe ambiental del río Sonora, 12 años después: “Agua Prieta se ha convertido en  |
+| América Móvil | -0.84 | JSC Ingenium, la nueva compañía de telefonía móvil, recibe autorización en México y compet |
+| TLEVISACPO.MX | -1.33 | Traición a Televisa: colaboradora olvida a Hoy y aparece de sorpresa en la competencia |
 
-**Ánimo general del mercado:** -0.42
-- **[+1]** Bolsa mexicana cierra con ganancias tras una racha de cuatro sesiones con pérdidas: La noticia sugiere un cambio positivo en la tendencia de la Bolsa Mexicana de Valores, lo que podría impulsar las acciones en las próximas semanas.
-- **[-1]** Banxico advierte más morosidad en tarjetas de crédito y créditos de auto: qué significa para tu bolsillo: La noticia sobre morosidad en tarjetas de crédito y créditos de auto podría afectar a los inversores de la Bolsa Mexicana de Valores, pero no es específica para ninguna empresa en particular.
-- **[+1]** CDMX emite bono rosa para financiar líneas 5 y 6 del Cablebús: Financiará líneas del Cablebús, lo que podría impulsar la inversión en la CDMX y, por extensión, la Bolsa Mexicana de Valores.
+**Ánimo general del mercado:** -0.57
+- **[-1]** El financiamiento ESG pierde participación en el mercado de deuda mexicano: Puede afectar la confianza del mercado en el financiamiento ESG, pero no tiene un impacto directo en la Bolsa Mexicana de Valores en sí.
+- **[-1]** La Bolsa Mexicana cede el 2,2 % y acumula cinco caídas en las últimas seis sesiones: La noticia indica una caída en el mercado mexicano, acumulando cinco sesiones consecutivas de caídas, lo que sugiere una tendencia bajista en el corto plazo.
+- **[-1]** Bolsa Mexicana de Valores cae 1.63% tras alza de tasas de la Fed: La caída de la Bolsa Mexicana de Valores es consecuencia de la alza de tasas de la Fed, lo que afecta a muchos mercados internacionales y no tiene un impacto directo en la Bolsa Mexicana de Valores específica.
