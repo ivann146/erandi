@@ -68,3 +68,6 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-09,noticias_ia,PINFRA.MX,COMPRA,771,323.1794,249171.29,722.6,Noticias positivas (puntuación +0.63)
 2026-12-09,momentum,BIMBOA.MX,VENTA,2179,73.4265,159996.34,463.99,rebalanceo
 2026-12-09,momentum,GRUMAB.MX,COMPRA,516,310.7805,160362.72,465.05,Subió +33.8% en 60 días
+2026-12-11,momentum,ALSEA.MX,VENTA,2732,57.4625,156987.5,455.26,rebalanceo
+2026-12-11,momentum,BIMBOA.MX,COMPRA,2138,73.113,156315.68,453.32,Subió +32.8% en 60 días
+2026-12-11,ml_noticias,GCARSOA1.MX,COMPRA,1403,176.7866,248031.61,719.29,Modelo 53.8% + noticias 0.46 × 3 pts = 55.2%

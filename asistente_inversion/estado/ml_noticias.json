@@ -1,17 +1,19 @@
 {
   "nombre": "ml_noticias",
-  "efectivo": 749111.721903245,
+  "efectivo": 500360.8155334726,
   "comision": 0.0029,
   "posiciones": {
-    "PE&OLES.MX": 355
+    "PE&OLES.MX": 355,
+    "GCARSOA1.MX": 1403
   },
-  "comisiones_pagadas": 725.4721372824706,
+  "comisiones_pagadas": 1444.7638198752911,
   "deslizamiento": 0.001,
   "isr": 0.1,
   "costos": {
-    "PE&OLES.MX": 706.7275439345213
+    "PE&OLES.MX": 706.7275439345213,
+    "GCARSOA1.MX": 177.29929178173367
   },
-  "deslizamiento_pagado": 249.9128930663943,
+  "deslizamiento_pagado": 497.69672392269933,
   "impuestos_pagados": 0.0,
   "anio": 2026,
   "ganancia_anio": 0.0,

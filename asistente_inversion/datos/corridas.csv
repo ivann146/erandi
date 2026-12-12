@@ -13,3 +13,4 @@ inicio_utc,fin_utc,modo,estado,analizador,noticias_nuevas,errores_noticias,fecha
 2026-12-11T12:07:55+00:00,2026-12-11T12:16:19+00:00,cierre,ok,ollama:qwen2.5:3b,34,0,2026-12-10,0,
 2026-12-12T06:34:16+00:00,2026-12-12T07:03:49+00:00,manana,ok,ollama:qwen2.5:3b,145,0,,,Órdenes para la apertura. No hay suficiente historia de precios.
 2026-12-12T07:50:43+00:00,2026-12-12T07:54:24+00:00,hora,ok,ollama:qwen2.5:3b,18,0,,0,La Bolsa no tuvo operaciones (cerrada o día festivo).
+2026-12-12T12:22:48+00:00,2026-12-12T12:28:16+00:00,cierre,ok,ollama:qwen2.5:3b,32,0,2026-12-11,3,
