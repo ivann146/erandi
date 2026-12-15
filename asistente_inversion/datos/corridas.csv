@@ -15,3 +15,4 @@ inicio_utc,fin_utc,modo,estado,analizador,noticias_nuevas,errores_noticias,fecha
 2026-12-12T07:50:43+00:00,2026-12-12T07:54:24+00:00,hora,ok,ollama:qwen2.5:3b,18,0,,0,La Bolsa no tuvo operaciones (cerrada o día festivo).
 2026-12-12T12:22:48+00:00,2026-12-12T12:28:16+00:00,cierre,ok,ollama:qwen2.5:3b,32,0,2026-12-11,3,
 2026-12-15T10:49:46+00:00,2026-12-15T11:09:39+00:00,manana,ok,ollama:qwen2.5:3b,211,2,,,Órdenes para la apertura. Dólar +6.7% en 20 días → exportadoras (peso débil) · futuros S&P en la noche +1.4% · VIX 25 · se invierte 100%
+2026-12-15T12:11:25+00:00,2026-12-15T12:19:47+00:00,hora,ok,ollama:qwen2.5:3b,36,0,,0,La Bolsa no tuvo operaciones (cerrada o día festivo).
