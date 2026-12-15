@@ -71,3 +71,17 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-11,momentum,ALSEA.MX,VENTA,2732,57.4625,156987.5,455.26,rebalanceo
 2026-12-11,momentum,BIMBOA.MX,COMPRA,2138,73.113,156315.68,453.32,Subió +32.8% en 60 días
 2026-12-11,ml_noticias,GCARSOA1.MX,COMPRA,1403,176.7866,248031.61,719.29,Modelo 53.8% + noticias 0.46 × 3 pts = 55.2%
+2026-12-15,noticias_ia,VESTA.MX,COMPRA,3460,69.8498,241680.23,700.87,🌅 Noticias positivas (puntuación +0.75) (apertura)
+2026-12-15,noticias_ia,AC.MX,VENTA,201,243.9458,49033.11,142.2,rebalanceo
+2026-12-15,noticias_ia,FUNO11.MX,VENTA,1327,35.7742,47472.35,137.67,rebalanceo
+2026-12-15,noticias_ia,PINFRA.MX,VENTA,139,306.9427,42665.04,123.73,rebalanceo
+2026-12-15,noticias_ia,VESTA.MX,VENTA,684,69.89,47804.79,138.63,rebalanceo
+2026-12-15,noticias_ia,GENTERA.MX,COMPRA,5437,35.5255,193152.1,560.14,Noticias positivas (puntuación +0.54)
+2026-12-15,momentum,GRUMAB.MX,VENTA,516,297.1925,153351.33,444.72,rebalanceo
+2026-12-15,momentum,ALSEA.MX,COMPRA,2668,57.1471,152468.44,442.16,Subió +28.1% en 60 días
+2026-12-15,ml,PE&OLES.MX,VENTA,355,649.8795,230707.22,669.05,rebalanceo
+2026-12-15,ml,ALPEKA.MX,VENTA,17519,13.1768,230844.53,669.45,rebalanceo
+2026-12-15,ml,ORBIA.MX,COMPRA,13116,18.3183,240262.81,696.76,Prob. de ganarle al IPC en 5 días: 56%
+2026-12-15,ml_noticias,GCARSOA1.MX,VENTA,1403,173.4364,243331.26,705.66,rebalanceo
+2026-12-15,ml_noticias,PE&OLES.MX,VENTA,355,649.8795,230707.22,669.05,rebalanceo
+2026-12-15,ml_noticias,ORBIA.MX,COMPRA,13317,18.3183,243944.79,707.44,Modelo 56.2% − noticias 0.41 × 3 pts = 55.0%
