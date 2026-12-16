@@ -85,3 +85,4 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-15,ml_noticias,GCARSOA1.MX,VENTA,1403,173.4364,243331.26,705.66,rebalanceo
 2026-12-15,ml_noticias,PE&OLES.MX,VENTA,355,649.8795,230707.22,669.05,rebalanceo
 2026-12-15,ml_noticias,ORBIA.MX,COMPRA,13317,18.3183,243944.79,707.44,Modelo 56.2% − noticias 0.41 × 3 pts = 55.0%
+2026-12-14,ml_noticias,ORBIA.MX,VENTA,13317,18.5514,247049.39,716.44,rebalanceo

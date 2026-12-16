@@ -1,19 +1,15 @@
 {
   "nombre": "ml_noticias",
-  "efectivo": 728372.3513884883,
+  "efectivo": 974705.2974097014,
   "comision": 0.0029,
-  "posiciones": {
-    "ORBIA.MX": 13317
-  },
-  "comisiones_pagadas": 3526.9153005414646,
+  "posiciones": {},
+  "comisiones_pagadas": 4243.358529366575,
   "deslizamiento": 0.001,
   "isr": 0.1,
-  "costos": {
-    "ORBIA.MX": 18.37142230408287
-  },
-  "deslizamiento_pagado": 1215.9108050193195,
+  "costos": {},
+  "deslizamiento_pagado": 1463.2074909553155,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": -26975.417788040097,
+  "ganancia_anio": -25294.702590298664,
   "impuesto_pendiente": 0.0
 }
