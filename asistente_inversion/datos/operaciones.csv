@@ -90,3 +90,5 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-16,macro,GAPB.MX,COMPRA,365,440.44,160760.6,466.21,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +4.3% en 20 días (apertura)"
 2026-12-16,momentum,GAPB.MX,VENTA,364,436.1834,158770.75,460.44,rebalanceo
 2026-12-16,momentum,GRUMAB.MX,COMPRA,525,298.8285,156884.98,454.97,Subió +27.5% en 60 días
+2026-12-17,macro,ASURB.MX,VENTA,313,495.0644,154955.17,449.37,rebalanceo
+2026-12-17,macro,PE&OLES.MX,COMPRA,240,648.658,155677.92,451.47,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +1.6% en 20 días (apertura)"
