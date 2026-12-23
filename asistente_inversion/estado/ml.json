@@ -1,19 +1,25 @@
 {
   "nombre": "ml",
-  "efectivo": 717393.5482294029,
+  "efectivo": 93.49475046797306,
   "comision": 0.0029,
   "posiciones": {
-    "ORBIA.MX": 13116
+    "CHDRAUIB.MX": 2135,
+    "VOLARA.MX": 14713,
+    "PE&OLES.MX": 339,
+    "LIVEPOLC-1.MX": 2332
   },
-  "comisiones_pagadas": 3486.448156340588,
+  "comisiones_pagadas": 6920.800002297126,
   "deslizamiento": 0.001,
   "isr": 0.1,
   "costos": {
-    "ORBIA.MX": 18.371422304082866
+    "CHDRAUIB.MX": 111.99540507306517,
+    "VOLARA.MX": 16.25318848714199,
+    "PE&OLES.MX": 703.4749083422607,
+    "LIVEPOLC-1.MX": 100.81192737979887
   },
-  "deslizamiento_pagado": 1201.9455841283047,
+  "deslizamiento_pagado": 2385.4921591995617,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": -41646.876830246474,
+  "ganancia_anio": -48091.74462950064,
   "impuesto_pendiente": 0.0
 }

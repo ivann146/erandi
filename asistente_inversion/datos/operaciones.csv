@@ -102,3 +102,19 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-22,macro,ALPEKA.MX,VENTA,11878,14.016,166481.69,482.8,rebalanceo
 2026-12-22,macro,PE&OLES.MX,COMPRA,239,682.672,163158.6,473.16,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +5.7% en 20 días (apertura)"
 2026-12-22,macro,AMXB.MX,COMPRA,6574,24.8749,163527.27,474.23,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +2.9% en 20 días (apertura)"
+2026-12-22,noticias_ia,PINFRA.MX,VENTA,632,315.5142,199404.95,578.27,Noticias negativas (puntuación -0.56)
+2026-12-22,noticias_ia,AC.MX,COMPRA,208,251.3611,52283.11,151.62,rebalanceo
+2026-12-22,noticias_ia,FUNO11.MX,COMPRA,1496,36.4564,54538.8,158.16,rebalanceo
+2026-12-22,noticias_ia,GENTERA.MX,COMPRA,1020,39.069,39850.41,115.57,rebalanceo
+2026-12-22,noticias_ia,VESTA.MX,COMPRA,718,71.8117,51560.83,149.53,rebalanceo
+2026-12-22,momentum,ALSEA.MX,VENTA,2668,58.2217,155335.55,450.47,rebalanceo
+2026-12-22,momentum,AMXB.MX,COMPRA,6140,25.1651,154513.96,448.09,Subió +30.4% en 60 días
+2026-12-22,ml,ORBIA.MX,VENTA,13116,17.9321,235196.78,682.07,rebalanceo
+2026-12-22,ml,CHDRAUIB.MX,COMPRA,2135,111.6716,238418.78,691.41,Prob. de ganarle al IPC en 5 días: 63%
+2026-12-22,ml,VOLARA.MX,COMPRA,14713,16.2062,238441.68,691.48,Prob. de ganarle al IPC en 5 días: 61%
+2026-12-22,ml,PE&OLES.MX,COMPRA,339,701.4407,237788.41,689.59,Prob. de ganarle al IPC en 5 días: 61%
+2026-12-22,ml,LIVEPOLC-1.MX,COMPRA,2332,100.5204,234413.62,679.8,Prob. de ganarle al IPC en 5 días: 57%
+2026-12-22,ml_noticias,PE&OLES.MX,COMPRA,347,701.4407,243399.93,705.86,Modelo 60.9% − noticias 0.11 × 3 pts = 60.6%
+2026-12-22,ml_noticias,CHDRAUIB.MX,COMPRA,2184,111.6716,243890.68,707.28,Modelo 63.1% − noticias 0.42 × 3 pts = 61.9%
+2026-12-22,ml_noticias,LIVEPOLC-1.MX,COMPRA,2426,100.5204,243862.53,707.2,Modelo 56.7% − noticias 0.44 × 3 pts = 55.4%
+2026-12-22,ml_noticias,VOLARA.MX,COMPRA,14854,16.2062,240726.75,698.11,Modelo 61.3% + noticias 0.11 × 3 pts = 61.6%
