@@ -118,3 +118,5 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-22,ml_noticias,CHDRAUIB.MX,COMPRA,2184,111.6716,243890.68,707.28,Modelo 63.1% − noticias 0.42 × 3 pts = 61.9%
 2026-12-22,ml_noticias,LIVEPOLC-1.MX,COMPRA,2426,100.5204,243862.53,707.2,Modelo 56.7% − noticias 0.44 × 3 pts = 55.4%
 2026-12-22,ml_noticias,VOLARA.MX,COMPRA,14854,16.2062,240726.75,698.11,Modelo 61.3% + noticias 0.11 × 3 pts = 61.6%
+2026-12-23,momentum,CHDRAUIB.MX,VENTA,1394,109.4904,152629.62,442.63,rebalanceo
+2026-12-23,momentum,AC.MX,COMPRA,606,250.0598,151536.24,439.46,Subió +27.7% en 60 días

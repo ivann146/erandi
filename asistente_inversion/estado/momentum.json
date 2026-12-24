@@ -1,29 +1,29 @@
 {
   "nombre": "momentum",
-  "efectivo": 13.806006284954492,
+  "efectivo": 225.09711163165048,
   "comision": 0.0029,
   "posiciones": {
-    "CHDRAUIB.MX": 1394,
     "VOLARA.MX": 10403,
     "BIMBOA.MX": 2138,
     "GRUMAB.MX": 525,
     "Q.MX": 735,
-    "AMXB.MX": 6140
+    "AMXB.MX": 6140,
+    "AC.MX": 606
   },
-  "comisiones_pagadas": 10995.017015503765,
+  "comisiones_pagadas": 11877.098006180597,
   "deslizamiento": 0.001,
   "isr": 0.1,
   "costos": {
-    "CHDRAUIB.MX": 119.90672400000001,
     "VOLARA.MX": 15.761275338520717,
     "BIMBOA.MX": 73.32506873510056,
     "GRUMAB.MX": 299.69513151153257,
     "Q.MX": 193.17099417979887,
-    "AMXB.MX": 25.238118293266293
+    "AMXB.MX": 25.238118293266293,
+    "AC.MX": 250.78498099806518
   },
-  "deslizamiento_pagado": 2794.355207543211,
+  "deslizamiento_pagado": 3098.5224639366343,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": -57820.001127886644,
+  "ganancia_anio": -72782.98479371247,
   "impuesto_pendiente": 0.0
 }
