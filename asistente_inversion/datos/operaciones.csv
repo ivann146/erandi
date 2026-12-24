@@ -120,3 +120,5 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-22,ml_noticias,VOLARA.MX,COMPRA,14854,16.2062,240726.75,698.11,Modelo 61.3% + noticias 0.11 × 3 pts = 61.6%
 2026-12-23,momentum,CHDRAUIB.MX,VENTA,1394,109.4904,152629.62,442.63,rebalanceo
 2026-12-23,momentum,AC.MX,COMPRA,606,250.0598,151536.24,439.46,Subió +27.7% en 60 días
+2026-12-24,macro,AMXB.MX,VENTA,6574,25.2248,165827.51,480.9,rebalanceo
+2026-12-24,macro,ALPEKA.MX,COMPRA,11309,14.6747,165955.73,481.27,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +4.5% en 20 días (apertura)"
