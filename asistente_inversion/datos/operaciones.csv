@@ -122,3 +122,8 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-23,momentum,AC.MX,COMPRA,606,250.0598,151536.24,439.46,Subió +27.7% en 60 días
 2026-12-24,macro,AMXB.MX,VENTA,6574,25.2248,165827.51,480.9,rebalanceo
 2026-12-24,macro,ALPEKA.MX,COMPRA,11309,14.6747,165955.73,481.27,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +4.5% en 20 días (apertura)"
+2026-12-24,noticias_ia,GENTERA.MX,VENTA,1381,40.0199,55267.54,160.28,rebalanceo
+2026-12-24,noticias_ia,VESTA.MX,VENTA,695,72.5774,50441.26,146.28,rebalanceo
+2026-12-24,noticias_ia,AC.MX,VENTA,196,251.6081,49315.2,143.01,rebalanceo
+2026-12-24,noticias_ia,FUNO11.MX,VENTA,1329,36.3336,48287.39,140.03,rebalanceo
+2026-12-24,noticias_ia,FEMSAUBD.MX,COMPRA,836,241.6914,202054.05,585.96,Noticias positivas (puntuación +0.51)

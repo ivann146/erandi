@@ -1,25 +1,27 @@
 {
   "nombre": "noticias_ia",
-  "efectivo": 30.89214221201837,
+  "efectivo": 112.66948591553955,
   "comision": 0.0029,
   "posiciones": {
-    "FUNO11.MX": 6920,
-    "AC.MX": 1003,
-    "VESTA.MX": 3494,
-    "GENTERA.MX": 6457
+    "FUNO11.MX": 5591,
+    "AC.MX": 807,
+    "VESTA.MX": 2799,
+    "GENTERA.MX": 5076,
+    "FEMSAUBD.MX": 836
   },
-  "comisiones_pagadas": 5491.371329856706,
+  "comisiones_pagadas": 6666.931095421423,
   "deslizamiento": 0.001,
   "isr": 0.1,
   "costos": {
     "FUNO11.MX": 37.013027628696406,
     "AC.MX": 250.75249501251724,
     "VESTA.MX": 70.45668538415647,
-    "GENTERA.MX": 36.18990473759971
+    "GENTERA.MX": 36.18990473759971,
+    "FEMSAUBD.MX": 242.39235214133143
   },
-  "deslizamiento_pagado": 1393.104707252439,
+  "deslizamiento_pagado": 1798.4718063582345,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": -12480.333291483046,
+  "ganancia_anio": -7042.0070832312995,
   "impuesto_pendiente": 0.0
 }
