@@ -127,3 +127,7 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-24,noticias_ia,AC.MX,VENTA,196,251.6081,49315.2,143.01,rebalanceo
 2026-12-24,noticias_ia,FUNO11.MX,VENTA,1329,36.3336,48287.39,140.03,rebalanceo
 2026-12-24,noticias_ia,FEMSAUBD.MX,COMPRA,836,241.6914,202054.05,585.96,Noticias positivas (puntuación +0.51)
+2026-12-28,macro,ALPEKA.MX,VENTA,11309,14.4555,163477.59,474.09,rebalanceo
+2026-12-28,macro,PE&OLES.MX,VENTA,239,704.3849,168348.0,488.21,rebalanceo
+2026-12-28,macro,GENTERA.MX,COMPRA,4151,40.0,166039.83,481.52,"🌅 Macro (todas, se invierte 100%): le ganó al IPC +7.3% en 20 días (apertura)"
+2026-12-28,macro,MEGACPO.MX,COMPRA,2538,64.5645,163864.7,475.21,"🌅 Macro (todas, se invierte 100%): le ganó al IPC +12.5% en 20 días (apertura)"

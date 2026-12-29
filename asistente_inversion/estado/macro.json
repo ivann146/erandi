@@ -1,16 +1,16 @@
 {
   "nombre": "macro",
-  "efectivo": 13.75007512405864,
+  "efectivo": 15.793251876340946,
   "comision": 0.0029,
   "posiciones": {
     "GRUMAB.MX": 542,
     "BIMBOA.MX": 2162,
     "VESTA.MX": 2303,
     "GMEXICOB.MX": 768,
-    "PE&OLES.MX": 239,
-    "ALPEKA.MX": 11309
+    "GENTERA.MX": 4151,
+    "MEGACPO.MX": 2538
   },
-  "comisiones_pagadas": 10399.00944918914,
+  "comisiones_pagadas": 12318.026805438747,
   "deslizamiento": 0.001,
   "isr": 0.1,
   "costos": {
@@ -18,12 +18,12 @@
     "BIMBOA.MX": 75.88501653459777,
     "VESTA.MX": 69.53031699856795,
     "GMEXICOB.MX": 205.8000945,
-    "PE&OLES.MX": 684.6517289672607,
-    "ALPEKA.MX": 14.717216360816574
+    "GENTERA.MX": 40.11595896489944,
+    "MEGACPO.MX": 64.75173705
   },
-  "deslizamiento_pagado": 3584.8793249451924,
+  "deslizamiento_pagado": 4246.6120305830855,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": -20638.745692729688,
+  "ganancia_anio": -19844.211267429724,
   "impuesto_pendiente": 0.0
 }
