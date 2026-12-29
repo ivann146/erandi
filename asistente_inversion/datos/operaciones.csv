@@ -131,3 +131,7 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-28,macro,PE&OLES.MX,VENTA,239,704.3849,168348.0,488.21,rebalanceo
 2026-12-28,macro,GENTERA.MX,COMPRA,4151,40.0,166039.83,481.52,"🌅 Macro (todas, se invierte 100%): le ganó al IPC +7.3% en 20 días (apertura)"
 2026-12-28,macro,MEGACPO.MX,COMPRA,2538,64.5645,163864.7,475.21,"🌅 Macro (todas, se invierte 100%): le ganó al IPC +12.5% en 20 días (apertura)"
+2026-12-29,macro,GENTERA.MX,VENTA,4151,39.8002,165210.46,479.11,rebalanceo
+2026-12-29,macro,MEGACPO.MX,VENTA,2538,63.966,162345.63,470.8,rebalanceo
+2026-12-29,macro,AMXB.MX,COMPRA,6527,25.4755,166278.27,482.21,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +5.6% en 20 días (apertura)"
+2026-12-29,macro,ALPEKA.MX,COMPRA,10854,14.6847,159387.41,462.22,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +2.0% en 20 días (apertura)"
