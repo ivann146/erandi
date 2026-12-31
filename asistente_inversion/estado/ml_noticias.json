@@ -1,25 +1,15 @@
 {
   "nombre": "ml_noticias",
-  "efectivo": 6.941923963313457,
+  "efectivo": 978501.5940793509,
   "comision": 0.0029,
-  "posiciones": {
-    "PE&OLES.MX": 347,
-    "CHDRAUIB.MX": 2184,
-    "LIVEPOLC-1.MX": 2426,
-    "VOLARA.MX": 14854
-  },
-  "comisiones_pagadas": 7061.810250284552,
+  "posiciones": {},
+  "comisiones_pagadas": 9907.697815474226,
   "deslizamiento": 0.001,
   "isr": 0.1,
-  "costos": {
-    "PE&OLES.MX": 703.4749083422607,
-    "CHDRAUIB.MX": 111.99540507306519,
-    "LIVEPOLC-1.MX": 100.81192737979887,
-    "VOLARA.MX": 16.25318848714199
-  },
-  "deslizamiento_pagado": 2434.1164857252684,
+  "costos": {},
+  "deslizamiento_pagado": 3416.439348308419,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": -25294.702590298664,
+  "ganancia_anio": -21498.405920649093,
   "impuesto_pendiente": 0.0
 }

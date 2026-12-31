@@ -1,16 +1,16 @@
 {
   "nombre": "momentum",
-  "efectivo": 225.09711163165048,
+  "efectivo": 20174.447893731103,
   "comision": 0.0029,
   "posiciones": {
-    "VOLARA.MX": 10403,
+    "VOLARA.MX": 9252,
     "BIMBOA.MX": 2138,
     "GRUMAB.MX": 525,
     "Q.MX": 735,
     "AMXB.MX": 6140,
     "AC.MX": 606
   },
-  "comisiones_pagadas": 11877.098006180597,
+  "comisiones_pagadas": 11935.119385448563,
   "deslizamiento": 0.001,
   "isr": 0.1,
   "costos": {
@@ -21,9 +21,9 @@
     "AMXB.MX": 25.238118293266293,
     "AC.MX": 250.78498099806518
   },
-  "deslizamiento_pagado": 3098.5224639366343,
+  "deslizamiento_pagado": 3118.5498634975615,
   "impuestos_pagados": 0.0,
   "anio": 2026,
-  "ganancia_anio": -72782.98479371247,
+  "ganancia_anio": -70974.86192625036,
   "impuesto_pendiente": 0.0
 }

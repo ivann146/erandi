@@ -135,3 +135,12 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-29,macro,MEGACPO.MX,VENTA,2538,63.966,162345.63,470.8,rebalanceo
 2026-12-29,macro,AMXB.MX,COMPRA,6527,25.4755,166278.27,482.21,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +5.6% en 20 días (apertura)"
 2026-12-29,macro,ALPEKA.MX,COMPRA,10854,14.6847,159387.41,462.22,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +2.0% en 20 días (apertura)"
+2026-12-30,momentum,VOLARA.MX,VENTA,1151,17.3826,20007.37,58.02,Subió +46.3% en 60 días
+2026-12-30,ml,VOLARA.MX,VENTA,14713,17.3826,255750.19,741.68,rebalanceo
+2026-12-30,ml,PE&OLES.MX,VENTA,339,684.9244,232189.36,673.35,rebalanceo
+2026-12-30,ml,LIVEPOLC-1.MX,VENTA,2332,102.3975,238790.97,692.49,rebalanceo
+2026-12-30,ml,CHDRAUIB.MX,VENTA,2135,108.5414,231735.79,672.03,rebalanceo
+2026-12-30,ml_noticias,PE&OLES.MX,VENTA,347,684.9244,237668.76,689.24,rebalanceo
+2026-12-30,ml_noticias,LIVEPOLC-1.MX,VENTA,2426,102.3975,248416.33,720.41,rebalanceo
+2026-12-30,ml_noticias,VOLARA.MX,VENTA,14854,17.3826,258201.13,748.78,rebalanceo
+2026-12-30,ml_noticias,CHDRAUIB.MX,VENTA,2184,108.5414,237054.31,687.46,rebalanceo
