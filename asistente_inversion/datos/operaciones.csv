@@ -144,3 +144,10 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-30,ml_noticias,LIVEPOLC-1.MX,VENTA,2426,102.3975,248416.33,720.41,rebalanceo
 2026-12-30,ml_noticias,VOLARA.MX,VENTA,14854,17.3826,258201.13,748.78,rebalanceo
 2026-12-30,ml_noticias,CHDRAUIB.MX,VENTA,2184,108.5414,237054.31,687.46,rebalanceo
+2026-12-31,noticias_ia,AC.MX,VENTA,807,252.2875,203595.97,590.43,🌅 Noticias negativas (puntuación -0.52) (apertura)
+2026-12-31,noticias_ia,FUNO11.MX,COMPRA,1320,37.027,48875.63,141.74,rebalanceo
+2026-12-31,noticias_ia,FEMSAUBD.MX,COMPRA,222,241.7315,53664.39,155.63,rebalanceo
+2026-12-31,noticias_ia,VESTA.MX,COMPRA,704,73.053,51429.3,149.14,rebalanceo
+2026-12-31,noticias_ia,GENTERA.MX,COMPRA,1196,40.5705,48522.35,140.71,rebalanceo
+2026-12-31,macro,ALPEKA.MX,VENTA,10854,14.6853,159394.24,462.24,rebalanceo
+2026-12-31,macro,GCC.MX,COMPRA,931,170.2,158456.23,459.52,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +0.9% en 20 días (apertura)"
