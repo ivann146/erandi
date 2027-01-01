@@ -151,3 +151,5 @@ fecha,cartera,ticker,tipo,acciones,precio,monto,comision,motivo
 2026-12-31,noticias_ia,GENTERA.MX,COMPRA,1196,40.5705,48522.35,140.71,rebalanceo
 2026-12-31,macro,ALPEKA.MX,VENTA,10854,14.6853,159394.24,462.24,rebalanceo
 2026-12-31,macro,GCC.MX,COMPRA,931,170.2,158456.23,459.52,"🌅 Macro (exportadoras, se invierte 100%): le ganó al IPC +0.9% en 20 días (apertura)"
+2026-12-31,momentum,AMXB.MX,VENTA,6140,25.2547,155063.99,449.69,rebalanceo
+2026-12-31,momentum,ALSEA.MX,COMPRA,2620,60.5505,158642.29,460.06,Subió +31.9% en 60 días
