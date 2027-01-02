@@ -60,3 +60,4 @@ inicio_utc,fin_utc,modo,estado,analizador,noticias_nuevas,errores_noticias,fecha
 2027-01-01T03:51:32+00:00,2027-01-01T04:00:45+00:00,cierre,ok,ollama:qwen2.5:3b,53,0,2026-12-31,2,
 2027-01-01T20:52:46+00:00,2027-01-01T21:04:11+00:00,manana,ok,ollama:qwen2.5:3b,77,1,,,Órdenes para la apertura. Dólar +1.8% en 20 días → exportadoras (peso débil) · S&P 500 del día -0.9% · VIX 18 · se invierte 100%
 2027-01-01T21:49:17+00:00,2027-01-01T21:51:27+00:00,hora,ok,ollama:qwen2.5:3b,8,2,,0,La Bolsa no tuvo operaciones (cerrada o día festivo).
+2027-01-02T03:33:08+00:00,2027-01-02T03:41:15+00:00,cierre,ok,ollama:qwen2.5:3b,30,0,2026-12-31,0,Sin precios nuevos (ya se había operado con los del 2026-12-31).
